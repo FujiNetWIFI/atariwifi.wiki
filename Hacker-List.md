@@ -13,6 +13,6 @@ If you have a board, please fill it in, and who it came from.
 ## @billlange1968
 * Rev2 board from @mozzwald
 
-## @TheRobotFactory
+## @A8bit (@TheRobotFactory)
 * Rev0 test rig, made myself (8266)
 * Rev3 board x2, made myself (8266)
