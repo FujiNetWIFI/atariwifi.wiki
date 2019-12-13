@@ -15,4 +15,4 @@ If you have a board, please fill it in, and who it came from.
 
 ## @a8bit (@TheRobotFactory)
 * Rev0 test rig, made myself (8266)
-* Rev3 board x2, made myself (8266)
+* Rev3 board x2, made myself (8266)(20191201)
