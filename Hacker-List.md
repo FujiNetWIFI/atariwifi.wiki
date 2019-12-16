@@ -8,7 +8,8 @@ If you have a board, please fill it in, and who it came from.
 * Rev3 board from @a8bit (8266) (20191201)
 
 ## @mozzwald
-* Both 8266 and ESP32 (needs filling in)
+* 2 x Nodemcu 8266 on Breadboard
+* ESP32-01-20191206
 
 ## @billlange1968
 * Rev2 board from @mozzwald
