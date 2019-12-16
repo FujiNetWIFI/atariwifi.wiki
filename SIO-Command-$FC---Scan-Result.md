@@ -1,4 +1,4 @@
-# Scan Result ($FC) ['X'] 
+# Scan Result ($FC)
 
 ## Description
 
