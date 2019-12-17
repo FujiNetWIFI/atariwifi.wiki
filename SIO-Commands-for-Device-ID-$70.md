@@ -14,6 +14,7 @@ The following table shows the currently proposed SIO commands for Device $70 - T
 | $D2       | [UDP Read](SIO-Command-$D2---UDP-Read)     |
 | $D3       | [UDP Write](SIO-Command-$D3---UDP-Write)   |
 | $D4       | [UDP Connect](SIO-Command-$D4---UDP-Connect) |
+| $F4       | [TNFS Read Host Slots](SIO-Command-$F4---TNFS-Read-Host-Slots) |
 | $F5       | [TNFS Close Directory](SIO-Command-$F5---TNFS-Close-Directory) |
 | $F6       | [TNFS Read Directory](SIO-Command-$F6---Read-TNFS-Directory) |
 | $F7       | [TNFS Open Directory](SIO-Command-$F7---Open-TNFS-Directory) |
