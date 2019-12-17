@@ -55,55 +55,98 @@ A TCP Status should be issued before the TCP read, to get the number of bytes av
     8070 RETURN
 
 ### CC65
-    
+        
     /**
-     * CIO Put call 
+     * CIO Get call
      */
     
     #include <atari.h>
     #include <6502.h>
-    #include <string.h>
     #include "sio.h"
     
     extern unsigned char err;
     extern unsigned char ret;
     extern unsigned char packet[256];
     
-    unsigned char putlen;
+    extern void _cio_status(void);
     
-    void _cio_put_flush(void)
-    {
-      OS.dcb.ddevic=0x70; // Network adapter
-      OS.dcb.dunit=1;
-      OS.dcb.dcomnd='w';  // write tcp string
-      OS.dcb.dstats=0x80; // specify a write
-      OS.dcb.dtimlo=0x1f; // Timeout
-      OS.dcb.dbyt=putlen;
-      OS.dcb.dbuf=&packet; // A packet.
-      OS.dcb.daux1=putlen;
-      siov();
-      err=OS.dcb.dstats;
-      putlen=0;
-    }
+    unsigned char getlen;
+    unsigned char* p;
     
-        
-    void _cio_put(void)
+    void _cio_get_chr(void)
     {
-      if (ret!=0x9b)
-        packet[putlen++]=ret;
+      if (getlen>0)
+        {
+          ret=*p++;
+          getlen--;
+        }
       else
         {
-          packet[putlen++]=ret;
-          _cio_put_flush();
-          memset(&packet,0,sizeof(packet));
+          err=136; // EOF
+          ret=0;
         }
-      err=1;
     }
     
+    void _cio_get_rec(void) 
+    {
+      err=1;
+    
+      _cio_get_chr();
+    
+      if (err==136)
+        return;
+    
+      if (ret==0x0D)
+        {
+          *p++;
+          getlen--;
+          ret=0x9B; // turn into EOL
+        }
+    }
+    
+    void _cio_get(void)
+    {
+    
+      // If buffer is empty, get next buffer from esp
+    
+      if (getlen==0)
+        {
+          _cio_status(); // Returns available bytes in DVSTAT and DVSTAT+1
+          getlen=OS.dvstat[0];
+    
+          if (getlen>0)
+            {
+              OS.dcb.ddevic=0x70;
+              OS.dcb.dunit=1;
+              OS.dcb.dcomnd='r';
+              OS.dcb.dstats=0x40;
+              OS.dcb.dtimlo=0x1f;
+              OS.dcb.dbyt=getlen;
+              OS.dcb.dbuf=&packet;
+              OS.dcb.daux=getlen;
+              siov();
+              err=OS.dcb.dstats;
+              p=&packet[0];
+            }
+        }
+    
+      switch(OS.ziocb.command)
+        {
+        case 0x05: // GETREC
+          _cio_get_rec();
+          break;
+        case 0x07: // GETCHR
+          _cio_get_chr();
+          break;
+        }
+    
+      OS.color2=getlen;
+     
+    }
+        
 ## See Also
 
 * TCP Connect
 * TCP Disconnect
 * TCP Write
 * TCP Status
-
