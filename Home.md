@@ -14,3 +14,5 @@ Do you have a board?
 --------------------
 Please put in your info into [The Hacker List](The-Hacker-List)
 
+Also, a quick reference for initial board-bring-up and testing:
+[Board-Bring-up.](Board-Bring-up.)
