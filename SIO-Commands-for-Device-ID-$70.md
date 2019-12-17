@@ -24,4 +24,4 @@ The following table shows the currently proposed SIO commands for Device $70 - T
 | $FC       | [Scan Result](SIO-Command-$FC---Scan-Result) |
 | $FD       | [Scan Networks](SIO-Command-$FD---Scan-Networks) |
 
-This list is very much in progress nad is subject to change.
+This list is very much in progress and is subject to change.
