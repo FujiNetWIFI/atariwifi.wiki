@@ -53,19 +53,19 @@ Used to specify the destination of UDP Write commands. Since UDP is connectionle
     8070 RETURN
    
 ### CC65
+    
+    unsigned char hostname[256];
 
-unsigned char hostname[256];
-
-// Set UDP destination
-OS.dcb.ddevic=0x70;
-OS.dcb.dunit=1;
-OS.dcb.dcomnd=0xD4;
-OS.dcb.dstats=0x80;
-OS.dcb.dbuf=&hostname;
-OS.dcb.dtimlo=0x0F;
-OS.dcb.dbyt=256; // Hostname buffer length
-OS.dcb.daux=256; // Hostname buffer length
-
+    // Set UDP destination
+    OS.dcb.ddevic=0x70;
+    OS.dcb.dunit=1;
+    OS.dcb.dcomnd=0xD4;
+    OS.dcb.dstats=0x80;
+    OS.dcb.dbuf=&hostname;
+    OS.dcb.dtimlo=0x0F;
+    OS.dcb.dbyt=256; // Hostname buffer length
+    OS.dcb.daux=256; // Hostname buffer length
+    
 ## See Also
 
 * UDP Listen
