@@ -6,4 +6,5 @@ More stuff to come, but for now:
 
 Do you have a board?
 --------------------
-[https://github.com/tschak909/atariwifi/wiki/Hacker-List](The Hacker List)
+Please put in your info into [The Hacker List](The-Hacker-List)
+
