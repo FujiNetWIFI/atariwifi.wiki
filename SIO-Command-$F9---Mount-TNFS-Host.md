@@ -30,11 +30,11 @@ unsigned char hostname[256];
     OS.dcb.ddevic=0x70;
     OS.dcb.dunit=1;
     OS.dcb.dcomnd=0xF9;
-    OS.dcb.dstats=0x80;
-    OS.dcb.dbuf=&hostname;
+    OS.dcb.dstats=0x00;
+    OS.dcb.dbuf=NULL;
     OS.dcb.dtimlo=0x0f;
-    OS.dcb.dbyt=256;
-    OS.dcb.daux=0;
+    OS.dcb.dbyt=0;
+    OS.dcb.daux=SLOT;
     siov();
 
 ## See Also
