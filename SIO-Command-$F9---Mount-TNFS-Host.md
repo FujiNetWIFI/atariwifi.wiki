@@ -13,11 +13,11 @@ Mounts a TNFS host, which connects to the TNFS server. Server returns a Session 
 | DDEVIC | $70 |
 | DUNIT	| $01 |
 | DCOMND | $F9 |
-| DSTATS | $80 |
-| DBUF | 256 byte buffer containing hostname |
+| DSTATS | $00 |
+| DBUF | Not used. |
 | DTIMLO | $0F |
-| DBYT | 256 |
-| DAUX1 | 0 |
+| DBYT | 0 |
+| DAUX1 | The Host Slot # | 
 | DAUX2 | 0 |
 
 ## Examples
