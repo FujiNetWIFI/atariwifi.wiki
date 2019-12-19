@@ -4,6 +4,8 @@
 
 Retrieve the next TNFS directory Entry text and place into buffer. AUX1 can be used to specify a maximum length to retrieve, which is subsequently truncated by the ESP. This is useful for making read commands more efficient for display, and using a subsequent TNFS Directory Open/TNFS Directory Read to get the full 256 character filename for mounting.
 
+AUX2 meanwhile, contains the requested host slot in which to read the directory entry, this is required because file descriptor numbers are not guaranteed to be mutually exclusive.
+
 ## Parameters
 
 | DCB  	|Value 	|
@@ -16,7 +18,7 @@ Retrieve the next TNFS directory Entry text and place into buffer. AUX1 can be u
 | DTIMLO | # of seconds before timeout |
 | DBYT | # of bytes to return in directory entry |
 | DAUX1 | size of directory entry, complementing DBYT |
-| DAUX2 | 0 |
+| DAUX2 | requested host slot |
 
 ## Returns
 
