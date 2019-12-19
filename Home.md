@@ -12,7 +12,7 @@ The current device ID for #FujiNet is $70. These commands affect operation of th
 
 Do you have a board?
 --------------------
-Please put in your info into [The Hacker List](The-Hacker-List)
+Please put in your info into [The Hacker List](Hacker-List)
 
 Also, a quick reference for initial board-bring-up and testing:
 [Board-Bring-up.](Board-Bring-up.)
