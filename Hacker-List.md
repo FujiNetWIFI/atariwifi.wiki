@@ -21,3 +21,7 @@ If you have a board, please fill it in, and who it came from.
 ## @jeffpiep
 * NodeMCU 8266 on breadboard
 * NodeMCU-32S on breadboard
+
+## @billkendrick
+* Rev3 board from @a8bit (20191223)
+  * "HiLetgo New Version ESP8266 NodeMCU CP2102 ESP-12E Internet WiFi Development Board Open Source Serial Wireless Module Works Great with Arduino IDE/Micropython" on its way from Amazon
