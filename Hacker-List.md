@@ -28,4 +28,4 @@ If you have a board, please fill it in, and who it came from.
 
 ## @dillera / @atariorbit
 * Rev3 board from @a8bit (MARSBAR)
-  * NodeMCU that i had sitting around from hacking last year
+  * NodeMCU (0.9 ESP12 Module) that I had sitting around from hacking last year
