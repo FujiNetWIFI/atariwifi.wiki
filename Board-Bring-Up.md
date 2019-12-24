@@ -12,7 +12,7 @@ If you have a board, either from us, or you've built one yourself, one way to te
 
 ### Install the ESP8266 or ESP32 Sketch Data Upload tool
 * Exit Arduino IDE if running
-*b Install the ESP8266 or ESP32 Sketch Data Upload tool by unpacking it into your ~/Arduino/tools folder, if tools does not exist, create it and put the unzipped folder into tools (with an 's')
+* Install the ESP8266 or ESP32 **Sketch Data Upload Tool** by unpacking it into your ~/Arduino/tools folder, if tools does not exist, create it and put the unzipped folder into tools (with an 's')
 *  [ESP8266 Sketch Data Upload Tool Download](https://github.com/esp8266/arduino-esp8266fs-plugin)
 *  [ESP32 Sketch Data Upload Tool Download](https://github.com/me-no-dev/arduino-esp32fs-plugin)
 
@@ -34,12 +34,10 @@ If you have a board, either from us, or you've built one yourself, one way to te
 
 IF all goes well, you will see the Network Configuration screen.
 
+### FujiNet Config Program
 * Select your network, enter password if needed.
-
 * at the host prompt, enter **fujinet.online** and press RETURN.
-
 * Select a disk image with the arrow keys, and RETURN to select. 
-
 * Before pressing RETURN, optionally hold down OPTION if BASIC is to be disabled.
 
 ## Notes:
