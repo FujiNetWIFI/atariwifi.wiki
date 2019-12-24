@@ -11,10 +11,10 @@ If you have a board, either from us, or you've built one yourself, one way to te
 *   Use 2.4.0 only for ESP8266!
 
 ### Install the ESP8266 or ESP32 Sketch Data Upload tool
-** Exit Arduino IDE if running
-** Install the ESP8266 or ESP32 Sketch Data Upload tool by unpacking it into your ~/Arduino/tools folder, if tools does not exist, create it and put the unzipped folder into tools (with an 's')
-*** [ESP8266 Sketch Data Upload Tool Download](https://github.com/esp8266/arduino-esp8266fs-plugin)
-*** [ESP32 Sketch Data Upload Tool Download](https://github.com/me-no-dev/arduino-esp32fs-plugin)
+* Exit Arduino IDE if running
+*b Install the ESP8266 or ESP32 Sketch Data Upload tool by unpacking it into your ~/Arduino/tools folder, if tools does not exist, create it and put the unzipped folder into tools (with an 's')
+*  [ESP8266 Sketch Data Upload Tool Download](https://github.com/esp8266/arduino-esp8266fs-plugin)
+*  [ESP32 Sketch Data Upload Tool Download](https://github.com/me-no-dev/arduino-esp32fs-plugin)
 
 ### Clone the latest copy of the #FujiNet code from github.
 [#FujiNet Github Repository](https://github.com/FujiNetWIFI/atariwifi)
