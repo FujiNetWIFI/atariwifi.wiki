@@ -4,7 +4,8 @@ If you have a board, either from us, or you've built one yourself, one way to te
 [Arduino IDE download](https://www.arduino.cc/en/Main/Software)
 
 * Install the ESP8266 or ESP32 Board Support Software (firmware)
-** Go into Tools->Board->Boards Manager and paste the appropriate URL for board support. 
+* * Go into Tools->Board->Boards Manager and paste the appropriate URL for board support. 
+
 *** ESP8266 Enter https://arduino.esp8266.com/stable/package_esp8266com_index.json
 *** ESP32 : https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
 ** Use the latest version for ESP32
