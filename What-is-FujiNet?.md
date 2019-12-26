@@ -1,12 +1,20 @@
-# What is FujiNet?
+# What is it?
 
-FujiNet is an under-development device for [Atari 8-bit computers](https://en.wikipedia.org/wiki/Atari_8-bit_family) (400, 800, XL and XE series, and XEGS) which connects to the SIO (peripheral) port of the Atari (or another peripheral connected to the SIO bus, via daisy-chaining) and makes available to the Atari a number of devices.
+FujiNet is an _under-development_ device for [Atari 8-bit computers](https://en.wikipedia.org/wiki/Atari_8-bit_family) (400, 800, XL and XE series, and XEGS) which connects to the Serial I/O (SIO) peripheral port found on all Atari computers (or connected to another peripheral on the SIO bus, via daisy-chaining), and makes available to the Atari a number of devices.
 
-It currently (as of Rev3, December 2019) consists of an [NodeMCU](https://en.wikipedia.org/wiki/NodeMCU) 1.0 device attached to an interface board which electrically attaches the NodeMCU to the SIO bus and provides the needed SIO connectors.
+It consists of an [Arduino](https://www.arduino.cc/) device -- as of Rev4 (December 2019), an [NodeMCU](https://en.wikipedia.org/wiki/NodeMCU) 1.0; as of Rev3, an [ESP32](https://en.wikipedia.org/wiki/ESP32) -- attached to an interface board which electrically connects the NodeMCU to the SIO bus and provides the needed SIO connectors.
 
-In some cases, these devices simulate real Atari peripherals, such as floppy disk drives (`D:` devices), RS232 and modem interfaces (`R:` devices), and more.
+# What does it do?
+
+In some cases, the devices FujiNet provides are meant to simulate real Atari peripherals, such as floppy disk drives (`D:` devices), RS232 and modem interfaces (`R:` devices), and more.
 
 Utilizing the device's Wi-Fi networking capabilities, it's possible to connect to other devices on a local network or Internet, e.g. [Bulletin Board Systems (BBSes)](https://en.wikipedia.org/wiki/Bulletin_board_system) or other systems over Telnet, or even mounting floppy disk images from the "cloud".
+
+They can be powered by the Atari's SIO port (+5V), or over USB.
+
+Recent revisions (Rev3 and Rev4) include an SIO pass-through port, allowing FujiNet to connect directly to your Atari, and other devices (e.g., real disk drives, printers, etc.) daisy-chain off of it.
+
+The most recent revision (Rev4) includes a slot for micro-SD ([Secure Digital](https://en.wikipedia.org/wiki/SD_card)) non-volatile memory cards.
 
 ## What Does it provide?
 Note: This project is under heavy development. This list is as of December 2019:
