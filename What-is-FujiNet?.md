@@ -6,11 +6,9 @@ It consists of an [Arduino](https://www.arduino.cc/) device -- as of Rev4 (Decem
 
 They can be powered by the Atari's SIO port (+5V), or over USB.
 
-Recent revisions (Rev3 and Rev4) include an SIO pass-through port, allowing FujiNet to connect directly to your Atari, and other devices (e.g., real disk drives, printers, etc.) daisy-chain off of it.
+Recent revisions (Rev3 and Rev4) include an SIO pass-through port, allowing FujiNet to connect directly to your Atari, and other devices (e.g., real disk drives, printers, etc.) to daisy-chain off of the FujiNet.
 
 The most recent revision (Rev4) includes a slot for micro-SD ([Secure Digital](https://en.wikipedia.org/wiki/SD_card)) non-volatile memory cards.
-
-----
 
 # What does it do?
 
