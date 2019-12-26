@@ -22,16 +22,16 @@ Read the currently mounted device slots
 
 ### CC65
 
-union
-{
-  struct
-  {
-  unsigned char hostSlot;
-  char file[36];
-  } slot[8];
-  unsigned char rawData[296];
-} deviceSlots;    
-    
+    union
+    {
+      struct
+      {
+      unsigned char hostSlot;
+      char file[36];
+      } slot[8];
+      unsigned char rawData[296];
+    } deviceSlots;    
+        
     // Query for host slots
     OS.dcb.ddevic=0x70;
     OS.dcb.dunit=1;
