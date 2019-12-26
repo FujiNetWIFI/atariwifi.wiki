@@ -11,7 +11,7 @@ Read the currently mounted device slots
 | DDEVIC | $70 |
 | DUNIT	| $01 |
 | DCOMND | $F3 |
-| DSTATS | $80 |
+| DSTATS | $40 |
 | DBUF | Pointer to a 256 byte buffer to hold all eight hosts, 32 characters per host. |
 | DTIMLO | $0F |
 | DBYT | 256 |
@@ -32,7 +32,7 @@ Read the currently mounted device slots
     OS.dcb.ddevic=0x70;
     OS.dcb.dunit=1;
     OS.dcb.dcomnd=0xF3; // Get host slots
-    OS.dcb.dstats=0x80;
+    OS.dcb.dstats=0x40;
     OS.dcb.dbuf=&hostSlots.rawData;
     OS.dcb.dtimlo=0x0f;
     OS.dcb.dbyt=256;
@@ -41,4 +41,4 @@ Read the currently mounted device slots
     
 ## See Also
 
-* [TNFS Read Host Slots](SIO-Command-%24F3---TNFS-Read-Host-Slots)
+* [TNFS Write Host Slots](SIO-Command-%24F3---TNFS-Write-Host-Slots)
