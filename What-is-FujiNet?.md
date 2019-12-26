@@ -4,20 +4,23 @@ FujiNet is an _under-development_ device for [Atari 8-bit computers](https://en.
 
 It consists of an [Arduino](https://www.arduino.cc/) device -- as of Rev4 (December 2019), an [NodeMCU](https://en.wikipedia.org/wiki/NodeMCU) 1.0; as of Rev3, an [ESP32](https://en.wikipedia.org/wiki/ESP32) -- attached to an interface board which electrically connects the NodeMCU to the SIO bus and provides the needed SIO connectors.
 
-# What does it do?
-
-In some cases, the devices FujiNet provides are meant to simulate real Atari peripherals, such as floppy disk drives (`D:` devices), RS232 and modem interfaces (`R:` devices), and more.
-
-Utilizing the device's Wi-Fi networking capabilities, it's possible to connect to other devices on a local network or Internet, e.g. [Bulletin Board Systems (BBSes)](https://en.wikipedia.org/wiki/Bulletin_board_system) or other systems over Telnet, or even mounting floppy disk images from the "cloud".
-
 They can be powered by the Atari's SIO port (+5V), or over USB.
 
 Recent revisions (Rev3 and Rev4) include an SIO pass-through port, allowing FujiNet to connect directly to your Atari, and other devices (e.g., real disk drives, printers, etc.) daisy-chain off of it.
 
 The most recent revision (Rev4) includes a slot for micro-SD ([Secure Digital](https://en.wikipedia.org/wiki/SD_card)) non-volatile memory cards.
 
-## What Does it provide?
-Note: This project is under heavy development. This list is as of December 2019:
+----
+
+# What does it do?
+
+In some cases, the devices FujiNet provides are meant to simulate real Atari peripherals, such as floppy disk drives (`D:` devices), RS232 and modem interfaces (`R:` devices), and more.
+
+Utilizing the device's Wi-Fi networking capabilities, it's possible to connect to other devices on a local network or Internet, e.g. [Bulletin Board Systems (BBSes)](https://en.wikipedia.org/wiki/Bulletin_board_system) or other systems over Telnet, or even mounting floppy disk images from the "cloud".
+
+## What devices does it provide?
+
+Note: This project is under heavy development. This list is current as of December 2019:
 
 ### Current functionality under development
 * `D:` disk drive
@@ -38,7 +41,7 @@ Since devices are handled via the Atari OS's Central I/O (CIO) subsystem, practi
 100 CLOSE #1
 ```
 
-### Possibilities
+### Future possibilities
 * `D:` disk drive, using storage local to the FujiNet device
   * Allowing the FujiNet to stand in for real floppy disk drives (Atari 810, 1050 and XF551), SIO2PC adapters (available from [AtariMax](https://www.atarimax.com/sio2pc/documentation/index.html) and elsewhere), and stand-alone devices like SIO2SD (available from [Lotharek](https://lotharek.pl/productdetail.php?id=58) and elsewhere), SIO2USB, and others
   * (This has been demonstrated with FujiNet Rev4 (code name "Ice Cream Sandwich") the [ESP32](https://en.wikipedia.org/wiki/ESP32)-based version))
@@ -52,8 +55,9 @@ Since devices are handled via the Atari OS's Central I/O (CIO) subsystem, practi
 
 On top of TLS and UDP, cryptographic protocols designed to provide communications security over computer networks, [Transport Layer Security (TLS)](https://en.wikipedia.org/wiki/Transport_Layer_Security) and [Datagram Transport Layer Security (DTLS)](https://en.wikipedia.org/wiki/Datagram_Transport_Layer_Security) respectively, are also a possibility, thanks to the computing horsepower of device powering FujiNet.
 
+# More information
+The information from [the "#FujiNet - a WIP SIO Network Adapter for the Atari 8-bit" thread on the AtariAge forums](https://atariage.com/forums/topic/298720-fujinet-a-wip-sio-network-adapter-for-the-atari-8-bit/) should all be covered here in the wiki, and/or on the FujiNet website.  For now, visit that thread for more info.
+
 ## What revisions have there been?
 See the [Prototype-Board-Revisions page](Prototype-Board-Revisions)
 
-## More information
-The information from [the "#FujiNet - a WIP SIO Network Adapter for the Atari 8-bit" thread on the AtariAge forums](https://atariage.com/forums/topic/298720-fujinet-a-wip-sio-network-adapter-for-the-atari-8-bit/) should all be covered here in the wiki, and/or on the FujiNet website.  For now, visit that thread for more info.
