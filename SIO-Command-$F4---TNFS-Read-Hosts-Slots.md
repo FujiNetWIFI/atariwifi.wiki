@@ -1,4 +1,4 @@
-# TNFS Read Device Slots ($F3) 
+# TNFS Read Device Slots ($F4) 
 
 ## Description
 
