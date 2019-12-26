@@ -19,8 +19,8 @@ There is no explicit checking for whether a disk image is mounted in a given slo
 | DBUF | Pointer to 256 byte buffer containing full path to ATR image |
 | DTIMLO | $0F | 
 | DBYT | 256 |
-| DAUX1 | 0 |
-| DAUX2 | 0 |
+| DAUX1 | slot # (0-7) |
+| DAUX2 | option bits (0=READ, 1=READ/WRITE, 7=FETCH WHOLE DISK IMAGE |
 
 ## Examples
 
@@ -36,7 +36,7 @@ There is no explicit checking for whether a disk image is mounted in a given slo
     OS.dcb.dbuf=&image;
     OS.dcb.dtimlo=0x0f;
     OS.dcb.dbyt=256;
-    OS.dcb.daux=1; // Mount to D1:
+    OS.dcb.daux=0; // Mount to D1:
     siov();
     
 ## See Also
