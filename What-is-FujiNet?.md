@@ -28,6 +28,9 @@ Note: This project is under heavy development. This list is as of December 2019:
   * (This has been demonstrated with FujiNet Rev4 (code name "Ice Cream Sandwich") the [ESP32](https://en.wikipedia.org/wiki/ESP32)-based version))
 * `C:` cassette drive
   * Interesting possibilities, since an audio track can be utilized ([seen here](https://youtu.be/s_HMJm-jbXk?t=72))
+* `P:` printer
+  * Print from the Atari to modern network ([IPP](https://en.wikipedia.org/wiki/Internet_Printing_Protocol) printers
+  * It might be possible for FujiNet itself to render to PDF, meaning the existing Atari software won't need to learn about modern printers
 * `Z:` realtime clock (a la RTime8 cartridges)
   * Say, using an [NTP client](https://github.com/esp8266/Arduino/blob/master/libraries/ESP8266WiFi/examples/NTPClient/NTPClient.ino)
 
