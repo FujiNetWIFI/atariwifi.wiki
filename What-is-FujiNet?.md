@@ -20,7 +20,15 @@ Note: This project is under heavy development. This list is as of December 2019:
   * Via Type 1 POLL handler, to provide a virtual Wi-Fi modem.
   * Use with existing Communications programs such as Ice-T, BobTerm, AMODEM, and PLATOTERM.
 * `N:` TCP/UDP networking, and controlling the FujiNet adapter itself (setting configuration, mounting images, etc.)
-  * This will allow whole new programs to be written which can natively handle network traffic
+  * This will allow whole new programs to be written which can natively handle network traffic (chat clients, games, etc.)
+
+Since devices are handled via the Atari OS's Central I/O (CIO) subsystem, practically any programming language on the Atari will be able to make use of these features network. For example, here's a simple networked program in BASIC:
+```basic
+10 OPEN #1,12,0,"N:HTTP://WWW.GOOGLE.COM/"
+20 DIM A$(1024):TRAP 100
+30 INPUT #1,A$:PRINT A$:GOTO 30
+100 CLOSE #1
+```
 
 ### Possibilities
 * `D:` disk drive, using storage local to the FujiNet device
@@ -33,6 +41,8 @@ Note: This project is under heavy development. This list is as of December 2019:
   * It might be possible for FujiNet itself to render to PDF, meaning the existing Atari software won't need to learn about modern printers
 * `Z:` realtime clock (a la RTime8 cartridges)
   * Say, using an [NTP client](https://github.com/esp8266/Arduino/blob/master/libraries/ESP8266WiFi/examples/NTPClient/NTPClient.ino)
+
+On top of TLS and UDP, cryptographic protocols designed to provide communications security over computer networks, [Transport Layer Security (TLS)](https://en.wikipedia.org/wiki/Transport_Layer_Security) and [Datagram Transport Layer Security (DTLS)](https://en.wikipedia.org/wiki/Datagram_Transport_Layer_Security) respectively, are also a possibility, thanks to the computing horsepower of device powering FujiNet.
 
 ## What revisions have there been?
 See the [Prototype-Board-Revisions page](Prototype-Board-Revisions)
