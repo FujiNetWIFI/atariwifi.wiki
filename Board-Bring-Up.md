@@ -16,8 +16,8 @@ If you have a board, either from us, or you've built one yourself, one way to te
 ### Install the ESP8266 or ESP32 Sketch Data Upload tool
 * Exit Arduino IDE if running
 * Install the ESP8266 or ESP32 **Sketch Data Upload Tool** by unpacking it into your ~/Arduino/tools folder, if tools does not exist, create it and put the unzipped folder into tools (with an 's')
-  * [ESP8266 Sketch Data Upload Tool Download](https://github.com/esp8266/arduino-esp8266fs-plugin)
-  * [ESP32 Sketch Data Upload Tool Download](https://github.com/me-no-dev/arduino-esp32fs-plugin)
+  * [ESP8266 Sketch Data Upload Tool Download](https://github.com/esp8266/arduino-esp8266fs-plugin/releases) ([source](https://github.com/esp8266/arduino-esp8266fs-plugin))
+  * [ESP32 Sketch Data Upload Tool Download](https://github.com/me-no-dev/arduino-esp32fs-plugin/releases) ([source](https://github.com/me-no-dev/arduino-esp32fs-plugin))
 
 ### Clone the latest copy of the #FujiNet code from github.
 [#FujiNet Github Repository](https://github.com/FujiNetWIFI/atariwifi)
