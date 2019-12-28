@@ -22,9 +22,9 @@ If you have a board, either from us, or you've built one yourself, one way to te
 ### Clone the latest copy of the #FujiNet code from github.
 [#FujiNet Github Repository](https://github.com/FujiNetWIFI/atariwifi)
 
-###  Open esp32/tests/config. (This will work for both boards)
-* Change line 4 define to ESP8266 or ESP32 depending on your board
+###  Open esp32/tests/multilator. (This will work for both boards)
 * Enable debugging if you want to receive it.
+* If you want to use DEBUG_N for networking, define DEBUG_SSID and DEBUG_PASSWORD to match your desired network.
 
 ### Connect your board to the USB port.
 
