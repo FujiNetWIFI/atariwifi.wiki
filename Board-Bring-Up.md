@@ -1,25 +1,23 @@
-If you have a board, either from us, or you've built one yourself, one way to test it is below:
+* If you have a board, either from us, or you've built one yourself, one way to test it is below:
 
 ### Install and Run Arduino IDE
 [Arduino IDE download](https://www.arduino.cc/en/Main/Software)
 
 ### Install the ESP8266 or ESP32 Board Support Software (firmware)
-*  Go into Arduino/Preferences and paste the appropriate URL in the *Additional Board Managers URLS* field 
-  *  ESP8266 https://arduino.esp8266.com/stable/package_esp8266com_index.json
-  *  ESP32 : https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
-
-*  Now go into Tools->Board->Boards Manager and search for '8266' or 'esp32' depending on your board.
-*  Select the proper version of the firmware and click on the Install button 
-  *  Use the latest version for ESP32
-  *  Use 2.4.0 only for ESP8266!
-
+* Go into Arduino/Preferences and paste the appropriate URL in the *Additional Board Managers URLS* field 
+  * ESP8266 https://arduino.esp8266.com/stable/package_esp8266com_index.json
+  * ESP32 : https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
+* Now go into Tools->Board->Boards Manager and search for '8266' or 'esp32' depending on your board.
+* Select the proper version of the firmware and click on the Install button 
+  * Use the latest version for ESP32
+  * Use 2.4.0 only for ESP8266!
 * Now go to Tools->Board and choose your NodeMCU or ESP32 board depending on your board.
 
 ### Install the ESP8266 or ESP32 Sketch Data Upload tool
 * Exit Arduino IDE if running
 * Install the ESP8266 or ESP32 **Sketch Data Upload Tool** by unpacking it into your ~/Arduino/tools folder, if tools does not exist, create it and put the unzipped folder into tools (with an 's')
-  *  [ESP8266 Sketch Data Upload Tool Download](https://github.com/esp8266/arduino-esp8266fs-plugin)
-  *  [ESP32 Sketch Data Upload Tool Download](https://github.com/me-no-dev/arduino-esp32fs-plugin)
+  * [ESP8266 Sketch Data Upload Tool Download](https://github.com/esp8266/arduino-esp8266fs-plugin)
+  * [ESP32 Sketch Data Upload Tool Download](https://github.com/me-no-dev/arduino-esp32fs-plugin)
 
 ### Clone the latest copy of the #FujiNet code from github.
 [#FujiNet Github Repository](https://github.com/FujiNetWIFI/atariwifi)
@@ -31,10 +29,8 @@ If you have a board, either from us, or you've built one yourself, one way to te
 ### Connect your board to the USB port.
 
 * Use the Upload function to upload the code to the board.
-
 * Use the Tools->ESP8266 (or ESP32) Sketch Data Upload Tool to upload the data in the data/ directory (the ATR image)
-** This happens automatically, just select the Data Upload Tool and the process will start
-
+  * This happens automatically, just select the Data Upload Tool and the process will start
 * You can then connect the #FujiNet to the Atari, and attempt to boot.
 
 If all goes well, you will see the Network Configuration screen....
@@ -48,4 +44,3 @@ If all goes well, you will see the Network Configuration screen....
 ## Notes:
 * for SparaDos SDX, use `COLD /N` to reboot and FujiNet should then load.
 * for U1MB users ensure BASIC is disabled
-
