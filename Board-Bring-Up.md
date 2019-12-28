@@ -4,9 +4,9 @@ If you have a board, either from us, or you've built one yourself, one way to te
 [Arduino IDE download](https://www.arduino.cc/en/Main/Software)
 
 ### Install the ESP8266 or ESP32 Board Support Software (firmware)
-* Go into Arduino/Preferences and paste the appropriate URL in the *Additional Board Managers URLS* field 
-  * ESP8266 https://arduino.esp8266.com/stable/package_esp8266com_index.json
-  * ESP32 : https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
+* Go into Arduino/Preferences (in Arduino 1.8.10 IDE, under "File->Preferences") and paste the appropriate URL in the *Additional Boards Manager URLs* field 
+  * ESP8266: https://arduino.esp8266.com/stable/package_esp8266com_index.json
+  * ESP32: https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
 * Now go into Tools->Board->Boards Manager and search for '8266' or 'esp32' depending on your board.
 * Select the proper version of the firmware and click on the Install button 
   * Use the latest version for ESP32
