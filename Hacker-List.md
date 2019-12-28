@@ -23,8 +23,10 @@ If you have a board, please fill it in, and who it came from.
 * NodeMCU-32S on breadboard
 
 ## @billkendrick
-* Rev3 board from @a8bit (20191223)
-  * "HiLetgo New Version ESP8266 NodeMCU CP2102 ESP-12E Internet WiFi Development Board Open Source Serial Wireless Module Works Great with Arduino IDE/Micropython" on its way from Amazon
+* Rev3 board from @a8bit (20191223), with HiLetgo New Version ESP8266 NodeMCU CP2102 ESP-12E (20191228)
+  * With slightly-modded Atari 1200XL (works fine with SIO2SD), works most reliably with USB power
+  * Successfully booted, configured WiFi, and mounted things over TNFS, connected directly to 1200XL SIO port
+  * Also seems to work connected to an [SIO Splitter](https://lotharek.pl/productdetail.php?id=158)
 
 ## @dillera / @atariorbit
 * Rev3 board from @a8bit (MARSBAR)
