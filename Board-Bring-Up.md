@@ -1,4 +1,4 @@
-* If you have a board, either from us, or you've built one yourself, one way to test it is below:
+If you have a board, either from us, or you've built one yourself, one way to test it is below:
 
 ### Install and Run Arduino IDE
 [Arduino IDE download](https://www.arduino.cc/en/Main/Software)
