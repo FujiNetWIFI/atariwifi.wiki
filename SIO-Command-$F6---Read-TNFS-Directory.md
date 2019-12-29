@@ -17,7 +17,7 @@ AUX2 meanwhile, contains the requested host slot in which to read the directory 
 | DBUF | Buffer to contain the directory entry 0-255 bytes |
 | DTIMLO | # of seconds before timeout |
 | DBYT | # of bytes to return in directory entry |
-| DAUX1 | size of directory entry, complementing DBYT |
+| DAUX1 | entry offset 0 being first entry |
 | DAUX2 | requested host slot |
 
 ## Returns
@@ -28,14 +28,26 @@ NUL terminated string with directory entry. or first byte contains 0x7F if no mo
 
 ### CC65
 
-    unsigned char num_entries=0;
-    unsigned char path[36];
-
-    // loop and read dir
-    while ((path[0]!=0x7F))
+    /**
+       A directory entry, with stat() information
+    */
+    union
+    {
+      struct
       {
-        memset(path,0,sizeof(path));
-        path[0]=0x7f;
+        unsigned short mode;
+        unsigned long size;
+        char filename[256];
+      } entry;
+      unsigned char rawData[262]; // max size.
+    } dirEntry;
+    
+    
+    // loop and read dir for display
+    while ((dirEntry.entry.filename[0]!=0x7F))
+      {
+        memset(dirEntry.rawData,0,sizeof(dirEntry.rawData);
+        dirEntry.entry.filename[0]=0x7F;
         OS.dcb.ddevic=0x70;
         OS.dcb.dunit=1;
         OS.dcb.dcomnd=0xF6;
@@ -43,12 +55,13 @@ NUL terminated string with directory entry. or first byte contains 0x7F if no mo
         OS.dcb.dbuf=&path;
         OS.dcb.dtimlo=0x0F;
         OS.dcb.dbyt=36;
-        OS.dcb.daux=36;
+        OS.dcb.daux1=offset;
+        OS.dcb.daux2=hostSlot;
         siov();
     
-        if (path[0]=='.')
+        if (dirEntry.entry.filename[0]=='.')
           continue;
-        else if (path[0]==0x7F)
+        else if (dirEntry.entry.filename[0]==0x7F)
           break;
         else
           {
