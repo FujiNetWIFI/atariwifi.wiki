@@ -8,6 +8,7 @@ Return current network adapter configuration:
 * Local IP Address
 * Gateway Address
 * Netmask
+* MAC Address
 
 ## Parameters
 
@@ -17,9 +18,9 @@ Return current network adapter configuration:
 | DUNIT	| $01 |
 | DCOMND | $E8 |
 | DSTATS | $40 |
-| DBUF | adapterConfig buffer (44 bytes) |
+| DBUF | adapterConfig buffer (50 bytes) |
 | DTIMLO | $0F | 
-| DBYT | 44 |
+| DBYT | 50 |
 | DAUX1 | 0 |
 | DAUX2 | 0 |
 
@@ -35,8 +36,9 @@ Return current network adapter configuration:
         unsigned char localIP[4];
         unsigned char gateway[4];
         unsigned char netmask[4];
+        unsigned char macAddress[6];
       };
-      byte rawData[44];
+      byte rawData[50];
     } adapterConfig;
        
     OS.dcb.ddevic=0x70;
