@@ -2,7 +2,7 @@
 
 FujiNet is an _under-development_ device for [Atari 8-bit computers](https://en.wikipedia.org/wiki/Atari_8-bit_family) (400, 800, XL and XE series, and XEGS) which connects to the Serial I/O (SIO) peripheral port found on all Atari computers (or connected to another peripheral on the SIO bus, via daisy-chaining), and makes available to the Atari a number of devices.
 
-It consists of an [Arduino](https://www.arduino.cc/) device -- as of Rev4 (December 2019), an [NodeMCU](https://en.wikipedia.org/wiki/NodeMCU) 1.0; as of Rev3, an [ESP32](https://en.wikipedia.org/wiki/ESP32) -- attached to an interface board which electrically connects the NodeMCU to the SIO bus and provides the needed SIO connectors.
+It consists of an [Arduino](https://www.arduino.cc/) device -- as of Rev4 (December 2019), an [NodeMCU](https://en.wikipedia.org/wiki/NodeMCU) 1.0; as of Rev3, an [ESP32](https://en.wikipedia.org/wiki/ESP32) -- attached to an interface board which electrically connects the NodeMCU to the SIO bus and provides the needed SIO connectors. ([This video gives](https://www.youtube.com/watch?v=nL34zDTPkcs) a nice overview of Arduino.)
 
 They can be powered by the Atari's SIO port (+5V), or over USB.
 
@@ -23,8 +23,8 @@ Note: This project is under heavy development. This list is current as of Decemb
 ### Current functionality under development
 * `D:` disk drive
   * Virtually mount, read, and write ATR disk images over TNFS.
-  * TNFS is protocol borrowed from the ZX Spectrum [Spectranet community](https://www.bytedelight.com/?page_id=3515), developed by creator of the Spectranet interface, Dylan Smith.
-  * It was understood that protocols like NFS and SMB were way too heavyweight to implement on 8-bit microcomputers, protocols like FTP and HTTP had way too much overhead, and protocols like TFTP and BOOTP were far too simple. So a nice medium was developed which maps the underlying filesystem in a simple, easy to implement protocol that can be used over UDP or TCP that uses a single connection.
+  * TNFS (Trivial Network File System) is a protocol borrowed from the ZX Spectrum [Spectranet community](https://www.bytedelight.com/?page_id=3515), developed by creator of the Spectranet interface, Dylan Smith ("Alioth").
+  * It was understood that protocols like NFS and SMB were way too heavyweight to implement on 8-bit microcomputers, protocols like FTP and HTTP had way too much overhead, and protocols like TFTP and BOOTP were far too simple. So a nice medium was developed which maps the underlying filesystem in a simple, easy to implement protocol that can be used over UDP or TCP that uses a single connection. ([Dylan's Slashdot journal post about the project, from 2009](https://slashdot.org/~Alioth/journal/231077))
 * `R:` RS232 / modem
   * Via Type 1 POLL handler, to provide a virtual Wi-Fi modem.
   * Use with existing Communications programs such as Ice-T, BobTerm, AMODEM, and PLATOTERM.
