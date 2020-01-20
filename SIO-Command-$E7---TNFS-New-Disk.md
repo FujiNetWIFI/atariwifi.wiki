@@ -44,11 +44,11 @@ Create a new, blank disk image on the specified host.
            
         OS.dcb.ddevic=0x70;
         OS.dcb.dunit=1;
-        OS.dcb.dcomnd=0xE8;
-        OS.dcb.dstats=0x00;
-        OS.dcb.dbuf=adapterConfig.rawData;
+        OS.dcb.dcomnd=0xE7;
+        OS.dcb.dstats=0x80;
+        OS.dcb.dbuf=newDisk.rawData;
         OS.dcb.dtimlo=0x0f;
-        OS.dcb.dbyt=44;
+        OS.dcb.dbyt=42;
         OS.dcb.daux=0; 
         siov();
         
