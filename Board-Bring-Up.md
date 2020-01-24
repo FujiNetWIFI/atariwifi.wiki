@@ -22,7 +22,7 @@ If you have a board, either from us, or you've built one yourself, one way to te
 ### Clone the latest copy of the #FujiNet code from github.
 [#FujiNet Github Repository](https://github.com/FujiNetWIFI/atariwifi)
 
-###  Open esp32/tests/multilator in Arduino IDE. (This will work for both boards)
+###  Open esp32/tests/multilator-rev2 in Arduino IDE. (This will work for both boards)
 * Enable debugging if you want to receive it.
 * If you want to use DEBUG_N for networking, define DEBUG_SSID and DEBUG_PASSWORD to match your desired network.
 
