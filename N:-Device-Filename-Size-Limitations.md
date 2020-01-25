@@ -13,6 +13,7 @@ The various file management systems (FMS) present in different disk operating sy
 | DOS 3.0         | 8.3 <sub>2</sub>
 | DOS 4.0         | 125
 | MyDOS           | 256
+| SpartaDOS       | 256 <sub>3</sub>
 | OS/A+           | 23
 | DOS XL          | 23
 | XDOS            | 45
@@ -21,6 +22,7 @@ The various file management systems (FMS) present in different disk operating sy
 
 1. The DUP throws a FILENAME TOO LONG error if this limit is breached.
 2. A combination of explicit input length limiting and over-eager pre-pending of D1: before N: for any KCP operations make this DOS unsuitable for N: usage in the utility package. An external utility will be needed.
+3. For Disk-based SpartaDOS, an implementation of XIO 40 will need to be added so that binary files can be loaded. This is because the binary loader is implemented in the FMS itself, and not the command processor.
 
 ## Adding to this page
 
