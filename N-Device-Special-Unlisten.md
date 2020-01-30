@@ -18,5 +18,5 @@ This closes a server listening socket, previously opened by an OPEN command with
 
 The following will close any server socket previously opened on IOCB #1
 
-   XIO 117,#1,0,0,"N:"
+    XIO 117,#1,0,0,"N:"
 
