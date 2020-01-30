@@ -19,4 +19,12 @@ Standard CIO returns, such as:
 
 ### BASIC
 
+Given a IOCB is opened with something like:
+
+    OPEN #1,4,0,"N:TCP:192.168.1.8:2000"
+
+The following will fetch the next available byte from the socket, and place in variable A.
+
+    GET #1,A
+
 TBD: I need a good example, here!
