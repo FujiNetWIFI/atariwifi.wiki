@@ -11,6 +11,7 @@ Programming Info
 The current device ID for #FujiNet is $70. These commands affect operation of the network adapter, and are used for various functions ranging from connecting TCP sockets, to altering wireless network parameters.
 
 [SIO Commands for Device $70](SIO-Commands-for-Device-ID-$70)
+[CIO Commands for N: Device](CIO-Commands-for-N:-Device)
 
 Do you have a board?
 --------------------
