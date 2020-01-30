@@ -1,6 +1,6 @@
 # Description
 
-Put the characters pointed to in the buffer by ICBAL/ICBAH, into the destination socket, until an ATASCII EOL ($9B) is reached.
+Put the characters pointed to in the buffer by ICBAL/ICBAH, into the destination socket, until an ATASCII EOL ($9B) is reached. Once an EOL is found, the buffer up until $9B is flushed at once.
 
 ## Parameters
 
