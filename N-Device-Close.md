@@ -8,8 +8,6 @@ Closes the client socket associated with the given IOCB; flushes TX buffer; disc
 
 * The IOCB of the channel to close
 
-None.
-
 ## Returns
 
 ## Examples
