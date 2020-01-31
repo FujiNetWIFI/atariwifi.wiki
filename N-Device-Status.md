@@ -4,8 +4,9 @@ The STATUS command returns one of six possible chunks of status information, on 
 
 If AUX1=0:
 
-* Bytes Available for read
-* If a server socket was specified in OPEN by AUX2=1, then 0 = No Client Waiting for connection accept., 1 = Client waiting for connection accept.
+* DVSTAT[0] - Bytes Available for read
+* DVSTAT[1] - If a server socket was specified in OPEN by AUX2=1, then 0 = No Client Waiting for connection accept., 1 = Client waiting for connection accept.
+* DVSTAT[2] - 1=connected, 0=disconnected
 
 If AUX1 is 1 to 5, then four bytes are returned in DVSTAT, which correspond to:
 
@@ -44,6 +45,10 @@ You can check the status for available bytes, by issuing
 and retrieving the number of bytes available:
 
     BAVAIL=PEEK(746)
+
+You should also check to see if the connection is available:
+
+    BCONNECTED=PEEK(748)
 
 or checking if a user is waiting
 
