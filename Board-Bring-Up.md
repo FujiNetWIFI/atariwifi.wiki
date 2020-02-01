@@ -10,7 +10,7 @@ If you have a board, either from us, or you've built one yourself, one way to te
 * Now go into Tools->Board->Boards Manager and search for '8266' or 'esp32' depending on your board.
 * Select the proper version of the firmware and click on the Install button 
   * Use the latest version for ESP32
-  * Use 2.4.0 only for ESP8266!
+  * Use the latest firmware for ESP8266
 * Now go to Tools->Board and choose your NodeMCU or ESP32 board depending on your board.
 
 ### Install the ESP8266 or ESP32 Sketch Data Upload tool
