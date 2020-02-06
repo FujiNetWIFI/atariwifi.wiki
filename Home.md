@@ -6,6 +6,10 @@ Welcome to the #fujinet wiki!
 More stuff to come, but for now:
 [The Original GoogleDoc](https://github.com/tschak909/atariwifi/wiki/The-Original-GoogleDoc)
 
+User Documentation
+------------------
+[[CONFIG Users Guide]]
+
 Programming Info
 ----------------
 The current device ID for #FujiNet is $70. These commands affect operation of the network adapter, and are used for various functions ranging from connecting TCP sockets, to altering wireless network parameters.
