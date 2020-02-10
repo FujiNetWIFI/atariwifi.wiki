@@ -37,8 +37,8 @@ See thwap tool, for examples of how to alter this value:
 
 ## See Also
 
-[[DIAGNOSTIC: Alter SIO Timing for T1]]
-[[DIAGNOSTIC: Alter SIO Timing for T2]]
-[[DIAGNOSTIC: Alter SIO Timing for T3]]
-[[DIAGNOSTIC: Alter SIO Timing for T4]]
-[[DIAGNOSTIC: Alter SIO Timing for T5]]
+* [[DIAGNOSTIC: Alter SIO Timing for T1]]
+* [[DIAGNOSTIC: Alter SIO Timing for T2]]
+* [[DIAGNOSTIC: Alter SIO Timing for T3]]
+* [[DIAGNOSTIC: Alter SIO Timing for T4]]
+* [[DIAGNOSTIC: Alter SIO Timing for T5]]
