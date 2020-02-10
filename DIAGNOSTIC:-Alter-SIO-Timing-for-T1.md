@@ -1,4 +1,4 @@
-# Alter SIO Timing for T1 ($B0)
+# Alter SIO Timing for T1 ($B1)
 
 ## Description
 
