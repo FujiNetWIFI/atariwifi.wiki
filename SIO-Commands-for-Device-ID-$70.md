@@ -9,6 +9,12 @@ The following table shows the currently proposed SIO commands for Device $70 - T
 | $72 ['r'] | [TCP Read](SIO-Command-$72---TCP-Read) |
 | $73 ['s'] | [TCP Status](SIO-Command-$73---TCP-Status) |
 | $77 ['w'] | [TCP Write](SIO-Command-$77---TCP-Write) |
+| $B0       | [[DIAGNOSTIC: Alter SIO Timing for T0]] |
+| $B1       | [[DIAGNOSTIC: Alter SIO Timing for T1]] |
+| $B2       | [[DIAGNOSTIC: Alter SIO Timing for T2]] |
+| $B3       | [[DIAGNOSTIC: Alter SIO Timing for T3]] |
+| $B4       | [[DIAGNOSTIC: Alter SIO Timing for T4]] |
+| $B5       | [[DIAGNOSTIC: Alter SIO Timing for T5]] |
 | $D0       | [UDP Listen](SIO-Command-$D0---UDP-Listen) |
 | $D1       | [UDP Status](SIO-Command-$D1---UDP-Status) |
 | $D2       | [UDP Read](SIO-Command-$D2---UDP-Read)     |
