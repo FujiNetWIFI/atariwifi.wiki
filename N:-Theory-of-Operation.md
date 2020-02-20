@@ -153,6 +153,7 @@ err=OS.dvstat[3];
 
 Error codes I can think of:
 
+* Error 128 - No active connection
 * Error 165 - Invalid Device spec.
 * Error 138 - Timeout
 * Error 170 - Invalid path (e.g. unknown host)
