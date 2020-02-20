@@ -157,5 +157,7 @@ Error codes I can think of:
 * Error 138 - Timeout
 * Error 170 - Invalid path (e.g. unknown host)
 * Error 171 - Connection immediately closed (is there something more appropriate for this?)
+* Error 172 - Could not allocate buffers
+
 
 
