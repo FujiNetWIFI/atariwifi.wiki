@@ -160,5 +160,57 @@ Error codes I can think of:
 * Error 171 - Connection immediately closed (is there something more appropriate for this?)
 * Error 172 - Could not allocate buffers
 
+Getting Status
+==============
+Status can be queried to, for example, check for the number of bytes waiting in the receive buffer. So if an IOCB was opened using one of the protocol strings above:
 
+```
+STATUS #1,A
+```
+
+Can be used to get the status of an open channel.
+
+This is translated into the following SIO command:
+
+```
+OS.dcb.ddevic=0x71;
+OS.dcb.dunit=1;
+OS.dcb.dcomnd='S';
+OS.dcb.dstats=0x40;
+OS.dcb.dbuf=&OS.dvstat;
+OS.dcb.dbyt=4;
+OS.dcb.dtimlo=0x0f;
+OS.dcb.daux=0;
+siov();
+```
+
+and the result of the fourth DVSTAT byte should be returned as both the return and error values to the CIO handler.
+
+The rest of the status information can be retrieved by looking at DVSTAT, which will have the following structure:
+
+| Offset | Description
+|---     |---
+| 0      | The Low byte of # of bytes waiting in buffer
+| 1      | The High byte of # of bytes waiting in buffer
+| 2      | Connection Status (0 = not connected, 1 = connected)
+| 3      | Last error (1 on success, otherwise an error
+
+Status and Interrupts
+---------------------
+Because #FujiNet has access to the INTERRUPT and PROCEED lines, we can code the CIO handler to be more intelligent about when to poll the #FujiNet for new status information. The general mode of operation is:
+
+1.  On CIO handler initialization, point OS.vinter to our interrupt handler
+2.  Set the interrupt enable flag in PIA's PACTL
+3.  When Interrupt goes LOW, our vector is called, which sets "dirty flag"
+4.  If dirty flag is set, poll for new data, then reset interrupt enable to indicate it has been serviced.
+5.  Repeat to step 2.
+
+_This would imply that there should be a digitalWrite to the INTERRUPT pin to pull LOW, **when to pull back HIGH?**_
+
+Reading and Writing
+-------------------
+
+Reading and writing are complementary functions with corresponding reciprocity in their parameters.
+
+Of note, Due to how SIO works, the number of requested bytes must be less than or equal to the number of bytes waiting in the buffer. For this reason, it is important that a Network Status command should be issued before any read or write, so that a usable value for # of bytes to retrieve is known.
 
