@@ -1,5 +1,7 @@
 # TCP Connect ($63) ['c'] 
 
+**This is now deprecated. It was initially used in tests/tcp, but is replaced by [[SIO Network Open]]**
+
 ## Description
 
 Establish a TCP connection to the named host and port, delimited by a colon, e.g. "WWW.GOOGLE.COM:80" 
