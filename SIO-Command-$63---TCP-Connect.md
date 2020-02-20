@@ -1,6 +1,6 @@
 # TCP Connect ($63) ['c'] 
 
-**This is now deprecated. It was initially used in tests/tcp, but is replaced by [[SIO Network Open]]**
+**This is now deprecated. It was initially used in tests/tcp, but is replaced by [[SIO Command $4E Network Open]]**
 
 ## Description
 
