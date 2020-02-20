@@ -15,8 +15,6 @@ The structure of this buffer is:
 | 2      | Connection Status (0 = not connected, 1 = connected)
 | 3      | Last error (1 on success, otherwise an error
 
-
-
 ## Parameters
 
 | DCB  	|Value 	|
