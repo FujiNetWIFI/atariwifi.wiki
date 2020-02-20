@@ -4,6 +4,8 @@ The N: device, provides a CIO level interface to TCP and HTTP functionality, all
 
 UDP communication is currently not implemented via the N: device, and must be used via the SIO interface.
 
+[[N: Theory of Operation]]
+
 ## Implemented commands
 
 * [OPEN](N-Device-Open)
