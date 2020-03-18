@@ -4,6 +4,37 @@ The production version of the #FujiNet firmware is being written in [Platform.IO
 
 The TNFSlib code currently targets the FS API that's present on the ESP32. The ESP8266 FS API is slightly different, and needs some help to get ported, so that the [Platform.IO](http://platformio.org/) code can cleanly work on e.g. the Mars Bar hardware. If you can help, please read on to do the bring-up.
 
+## Install git
+
+If you haven't already done so. Please install git, which is required to check out the code from the source code repository.
+
+### Linux
+
+#### Debian/Ubuntu/Mint/etc.
+
+```
+apt-get install git-core
+```
+
+or 
+
+```
+apt-get install build-essential
+```
+
+Which also adds a bunch of useful things.
+
+#### Todo: Add more Linux distributions
+
+### Windows
+
+Under Windows, git can simply be installed from here:
+https://git-scm.com/download/win
+
+### Mac OS
+
+I Highly suggest installing XCode, which will give you 'git', from the App Store.
+
 ## Install VS.Code
 
 Microsoft VS.Code is used as the IDE for [Platform.IO](http://platformio.org/), in contrast to the Arduino IDE. You can get a copy of it for Windows, Linux, or Mac.
