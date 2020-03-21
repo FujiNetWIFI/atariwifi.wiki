@@ -21,6 +21,7 @@ Development Info
 ----------------
 
 * [[Active Branches]]
+* [[Printer Emulation]]
 
 Do you have a board?
 --------------------
