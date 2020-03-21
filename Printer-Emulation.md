@@ -9,6 +9,9 @@ There is also a file printer capability for capturing raw SIO buffers to a singl
 
 Most of the printers are made to output PDF except the 1020 outputs SVG.
 
+# Testing
+A number of short [Atari programs](https://github.com/jeffpiep/Atari-Printer-Test-Programs) were found or written to test the emulated printers. Where possible, FujiNet output was compared side-by-side with real output or example output found in manuals.
+
 # PDF Development
 The standard PDF document generation libraries are generally quite large and very flexible. For FujiNet a compact, custom, library was made to emulate the basic actions of the printers. For example, functions are implemented to output PDF code to start a new page, output a line of text, set the font, etc. The functions also keep track of file locations of all the PDF objects and builds a cross-reference table (xref) at the end of the PDF file. 
 
