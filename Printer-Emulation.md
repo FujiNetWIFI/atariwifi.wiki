@@ -14,3 +14,4 @@ The standard PDF document generation libraries are generally quite large and ver
 
 Several resources were used to figure out how to generate PDF files on FujiNet:
 * [Make your own PDF file – Hello World](https://blog.idrsolutions.com/2013/01/understanding-the-pdf-file-format-overview/#helloworld)
+* [PDF Reference, Third Edition - Adobe](https://www.adobe.com/content/dam/acom/en/devnet/pdf/pdfs/pdf_reference_archives/PDFReference.pdf) - PDF
