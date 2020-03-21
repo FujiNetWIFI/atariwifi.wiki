@@ -1,0 +1,1 @@
+Several Atari printers are emulated to generate PDF output.
