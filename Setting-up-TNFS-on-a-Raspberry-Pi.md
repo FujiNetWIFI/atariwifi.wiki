@@ -9,7 +9,7 @@
 * sudo -i
 * apt-get install git
 * apt-get install samba samba-common-bin
-* git clone http://github.comspectrumero/spectranet.git
+* git clone http://github.com/spectrumero/spectranet.git
 * cd tnfs/tnfsd
 * make OS=LINUX
 * copy tnfsd to /usr/local/sbin
