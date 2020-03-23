@@ -35,3 +35,9 @@ Also, a quick reference for initial board-bring-up and testing:
 The PLATFORM.IO version of the code is also ready for a wider group of testers, which combines all of the individual Arduino tests into a single firmware, and this will be the production firmware.
 
 [[Board Bring up for PLATFORM.IO code]]
+
+Setting up a TNFS Server
+------------------------
+If you want to be able to expose files to #FujiNet users (e.g. for D: device use), you can set up a TNFS server.
+
+[[Setting up TNFS on a Raspberry Pi]]
