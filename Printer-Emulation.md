@@ -36,8 +36,7 @@ There are a few fonts in the wild that are close to the Atari printers' but ofte
 ## Font Development
 The following workflow is followed to make fonts for FujiNet:
 * [FontStruct](https://fontstruct.com) is useful for making matrix fonts. The shape, size and spacings of the dots can be adjusted. A TTF font file can be downloaded for free.
-* [FontForge]() is used to create a Type 1 font from another format. With a FontStruct TTF, the following steps were done:
-** Change the Em size to 1000
+* [FontForge]() is used to create a Type 1 font from another format. With a FontStruct TTF, the following steps were done: Change the Em size to 1000, double check with width, round to the nearest int, save as Type 1 binary with PFM file.
 
 
 ## Anatomy of a FujiNet PDF File
