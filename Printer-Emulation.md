@@ -33,7 +33,9 @@ There are a few fonts in the wild that are close to the Atari printers' but ofte
 * Atari 822 - A custom [Atari 822 Thermal](https://fontstruct.com/fontstructions/show/1739620/atari-822-thermal) font was generated based on real printer output. At first this [5x7 Matrix](https://fontstruct.com/fontstructions/show/847768/5x7_dot_matrix) font was used, but the lower case characters are not a good match in vertical placement. 
 * Epson - plan to use the amazingly thorough [FX Matrix font family](http://const-iterator.de/fxmatrix/)
 
-##Font Development
-
+## Font Development
+The following workflow is followed to make fonts for FujiNet:
+* fontstruct
+* 
 
 ## Anatomy of a FujiNet PDF File
