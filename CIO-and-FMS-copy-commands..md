@@ -35,4 +35,20 @@ Source being E:
 
 Source or destination not containing a filename (E:, P:, etc.), is passed to CIO as: e.g. "E:**", as an aside, MyDOS will open E: if specified on IOCB #7.
 
+Destination devices with no filename
+------------------------------------
 
+If A device is specified as destination without a filename, the source filename will be concatenated. e.g.
+```
+Select Item (RETURN for menu):C
+File source, destination?
+D2:TEST,P:
+```
+IOCB #1 will have the following filename:
+```
+D1:TEST
+```
+IOCB #2 will have the following filename:
+```
+P:TEST
+```
