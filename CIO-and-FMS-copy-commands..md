@@ -52,3 +52,52 @@ IOCB #2 will have the following filename:
 ```
 P:TEST
 ```
+
+OS/A+ / DOS XL 2
+----------------
+The same FMS, but a drastically different DUP implemented as a CLI.
+
+* Copy command opens each file on a seperate IOCB.
+* Filenames without extensions have a . added to the end, e.g. 
+```
+D1:TEST
+``` 
+becomes 
+```
+D1:TEST.
+```
+
+* If destination does not have a filename (e.g. E: P: N:), then the filename is concatenated, so:
+```
+D1: COPY D2:TEST E:
+```
+Opens an IOCB #1 with filename:
+```
+D2:TEST.
+```
+and opens an IOCB #2 with filename:
+```
+E:TEST.
+```
+
+Source paths without a filename
+-------------------------------
+
+For source paths without a filename, copy will append a wildcard specification of *.*, e.g.
+
+```
+D1: COPY E: D2:TEST2
+```
+
+COPY will open IOCB #1 with the following filename
+```
+E:*.*
+```
+
+and will open IOCB #2 for writing with the following filename
+```
+D2:TEST2
+```
+
+'''note:''' that there is no period in the TEST2 filename, copy doesn't add one in this case.
+ 
