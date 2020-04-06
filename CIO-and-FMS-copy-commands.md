@@ -101,3 +101,23 @@ D2:TEST2
 
 '''note:''' that there is no period in the TEST2 filename, copy doesn't add one in this case.
  
+OS/A+ 4.1
+=========
+Similar code-base to OS/A+ 2, with the difference that the Apple DOS FMS is used, instead of the Atari DOS 2.0 FMS.
+
+COPY Filenames
+--------------
+OS/A+ 4.1 COPY uses a fixed file length of 33 characters, padded with spaces. e.g. given a COPY command of
+```
+D1: COPY D1:ADOS.COM D2:
+```
+
+COPY will open source as IOCB #1 as:
+```
+"D1:ADOS.COM                      "
+```
+and destination as IOCB #2 as:
+```
+"D2:ADOS.COM                      "
+```
+
