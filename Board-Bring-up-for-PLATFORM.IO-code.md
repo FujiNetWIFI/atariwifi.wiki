@@ -127,32 +127,44 @@ For some features, such as Network Debugging, we need to know the SSID and PASSW
 
 Save the file. It will not be checked into version control, as it has been explicitly excluded in git.
 
-## Attempt to compile
+## Fix for FujiNet with WROVER module
 
-Select the Platform.IO tab (it looks like an alien head, add picture.), and press Build.
+The latest FujiNet hardware contains the ESP32 WROVER module which has a slightly different pinout than the previously used WROOM module. **IF** you have the WROVER module you **must** modify the ESP32 PlatformIO core. Open the file `your-platformio-dir/packages/framework-arduinoespressif32/cores/esp32/HardwareSerial.cpp` with a text editor and near the top change `#define RX2` to 33 and `#define TX2` to 21.
 
 ## Alter platformio.ini to change your COM port for your ESP32 or ESP8266 board:
 
 Select the Explorer tab,and select the platformio.ini file.
 
-Uncomment the appropriate [env:nodemcuv2] or [env:esp32] section,and alter the upload_port and monitor_port values, e.g.:
+Uncomment the appropriate [env:nodemcuv2] or [env:esp32] section. Alter the upload_port and monitor_port values. If using the WROVER module you should use the 16MB partition layout and uncomment the SPIRAM / PSRAM lines
 
 ```
 [env:esp32]
 platform = espressif32
-board = esp32doit-devkit-v1 
-;nodemcu-32s
+build_type = debug
+board = fujinet_board
 framework = arduino
-build_flags = 
+build_flags =
+    ;-D JTAG
     -D ESP_32
     -D DEBUG_S
     -D BUG_UART=Serial
     -D DEBUG_SPEED=921600
-upload_port = COM14 ;COM3
+    ;-D BLUETOOTH_SUPPORT
+    ;-D BOARD_HAS_PSRAM
+    ;-D CONFIG_SPIRAM_CACHE_WORKAROUND
+    ;-mfix-esp32-psram-cache-issue
+;board_build.partitions = fujinet_partitions_16MB.csv
+board_build.partitions = fujinet_partitions_4MB.csv
+upload_port = COM3
 upload_speed = 921600
-monitor_port = COM14 ;COM3
+monitor_port = COM3
 monitor_speed = 921600
+lib_ldf_mode = deep+
 ```
+
+## Attempt to compile
+
+Select the Platform.IO tab (it looks like an alien head, add picture.), and press Build.
 
 ## Upload the firmware to your ESP32 board.
 
