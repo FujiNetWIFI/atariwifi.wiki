@@ -36,7 +36,7 @@ There are a few fonts in the wild that are close to the Atari printers' but ofte
 ## Font Development
 The following workflow is followed to make fonts for FujiNet:
 * [FontStruct](https://fontstruct.com) is useful for making matrix fonts. The shape, size and spacings of the dots can be adjusted (using the Filter feature). Characters are place right on the baseline. Uniform spacing of width+1 is set in the Preview pane. A TTF font file can be downloaded for free. 
-* [FontForge](https://fontforge.org/en-US/) is used to clean up the font and create an OTF font from the TTF. With the FontStruct TTFs for the 820 and 822, the following steps were done: Re-encode to Windows ANSI; remove spurious codes and glyphs; copy space to blank characters; change the Em size to 1000; uniform scale relative to the glyph origin by 70% to get the height right; round to the nearest int; find extrema; save as an OTF.
+* [FontForge](https://fontforge.org/en-US/) is used to clean up the font and create an OTF font from the TTF. With the FontStruct TTFs for the 820 and 822, the following steps were done: Re-encode to Windows ANSI; remove spurious codes and glyphs; copy space to blank characters; change the Em size to 1000; uniform scale relative to the glyph origin by 70% to get the height right; round to the nearest int; find extrema; set the Windows font parameter ascent to 1000 if needed and change x height to actual;save as an OTF.
 * Install the OTF to the operating system (Windows)
 * Create a simple Word document in the font and print a PDF using novaPDF. The option to embed the entire font is selected.
 * Use a HEX editor to remove everything from the PDF except the FontFile object contents, which is saved into the fujinet data directory.
