@@ -19,7 +19,7 @@ would be translated to:
 N:HTTP://35.239.67.240/BURIEDBU.COM
 ```
 
-It is possible to clear the prefix by sending either a completely zeroed buffer, or a buffer containing a single EOL.
+It is possible to clear the prefix by sending either a completely zeroed buffer, or a buffer containing a single EOL ($9B)
 
 ## Parameters
 
