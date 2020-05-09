@@ -4,22 +4,12 @@ The following table shows the currently proposed SIO commands for Device $70 - T
 
 | Command   | Description |
 |---        |---
-| $63 ['c'] | [TCP Connect](SIO-Command-$63---TCP-Connect) |
-| $64 ['d'] | [TCP Disconnect](SIO-Command-$72---TCP-Disconnect) |
-| $72 ['r'] | [TCP Read](SIO-Command-$72---TCP-Read) |
-| $73 ['s'] | [TCP Status](SIO-Command-$73---TCP-Status) |
-| $77 ['w'] | [TCP Write](SIO-Command-$77---TCP-Write) |
 | $B0       | [[DIAGNOSTIC: Alter SIO Timing for T0]] |
 | $B1       | [[DIAGNOSTIC: Alter SIO Timing for T1]] |
 | $B2       | [[DIAGNOSTIC: Alter SIO Timing for T2]] |
 | $B3       | [[DIAGNOSTIC: Alter SIO Timing for T3]] |
 | $B4       | [[DIAGNOSTIC: Alter SIO Timing for T4]] |
 | $B5       | [[DIAGNOSTIC: Alter SIO Timing for T5]] |
-| $D0       | [UDP Listen](SIO-Command-$D0---UDP-Listen) |
-| $D1       | [UDP Status](SIO-Command-$D1---UDP-Status) |
-| $D2       | [UDP Read](SIO-Command-$D2---UDP-Read)     |
-| $D3       | [UDP Write](SIO-Command-$D3---UDP-Write)   |
-| $D4       | [UDP Connect](SIO-Command-$D4---UDP-Connect) |
 | $E7       | [TNFS New Disk](SIO-Command-$E7---TNFS-New-Disk) |
 | $E8       | [Get Adapter Config](SIO-Command-$E8---Get-Adapter-Config) |
 | $E9       | [TNFS Unmount Disk Image](SIO-Command-$E9---TNFS-Unmount-Disk-Image) |
