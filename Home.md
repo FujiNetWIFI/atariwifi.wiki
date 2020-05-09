@@ -10,6 +10,11 @@ User Documentation
 ------------------
 [[CONFIG Users Guide]]
 
+Schematics
+----------
+Schematics for the latest board can be found, here: 
+![WROVER-Schematic](https://github.com/FujiNetWIFI/atariwifi/raw/master/schematics/fujinet-esp32-wrover.jpg)
+
 Programming Info
 ----------------
 The current device ID for #FujiNet is $70. These commands affect operation of the network adapter, and are used for various functions ranging from connecting TCP sockets, to altering wireless network parameters.
