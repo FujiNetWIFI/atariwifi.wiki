@@ -1,4 +1,5 @@
 | Bit | Description
+|---  |---
 | 0   | Translate CR to EOL
 | 1   | Translate LF to EOL 
 | 2   | READ
