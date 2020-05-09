@@ -10,6 +10,7 @@ The following table shows the currently proposed SIO commands for Device $70 - T
 | $B3       | [[DIAGNOSTIC: Alter SIO Timing for T3]] |
 | $B4       | [[DIAGNOSTIC: Alter SIO Timing for T4]] |
 | $B5       | [[DIAGNOSTIC: Alter SIO Timing for T5]] |
+| $E6       | [TNFS Unmount Host](SIO-Command-$E6---Umount-Host) |
 | $E7       | [TNFS New Disk](SIO-Command-$E7---TNFS-New-Disk) |
 | $E8       | [Get Adapter Config](SIO-Command-$E8---Get-Adapter-Config) |
 | $E9       | [TNFS Unmount Disk Image](SIO-Command-$E9---TNFS-Unmount-Disk-Image) |
@@ -27,6 +28,6 @@ The following table shows the currently proposed SIO commands for Device $70 - T
 | $FB       | [Set SSID and Connect](SIO-Command-$FB---Set-SSID-and-Connect) |
 | $FC       | [Scan Result](SIO-Command-$FC---Scan-Result) |
 | $FD       | [Scan Networks](SIO-Command-$FD---Scan-Networks) |
-| $FF       | [[SIO Command $FF Reset FujiNet]]
+| $FF       | [Reset FujiNet](SIO-Command-$FF---Reset-FujiNet) |
 
 This list is very much in progress and is subject to change.
