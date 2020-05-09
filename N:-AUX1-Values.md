@@ -1,4 +1,5 @@
 | Bit | Description
+|---  |---
 | 0   | NOT USED
 | 1   | NOT USED
 | 2   | READ
