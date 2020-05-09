@@ -14,7 +14,7 @@ If a devicespec is invalid, then an ERROR 165 is returned on the subsequent STAT
 | DUNIT	| $01 - $04  	|
 | DCOMND | $4F 'O' |
 | DSTATS | $80 |
-| DBUF | a 256 byte buffer containing devicespec |
+| DBUF | a 256 byte buffer containing [[N: devicespec]] |
 | DTIMLO | $0F |
 | DBYT | 256 |
 | DAUX1 | [[N: AUX1 Values]] |
