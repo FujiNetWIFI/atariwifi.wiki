@@ -1,3 +1,29 @@
+Rev6 - ESP32-03.2-20200414
+====
+* Designed by: @mozzwald
+* Vertical Design
+* First to use ESP32-WROVER module with 16MB Flash & 8MB PSRAM
+* Mistake in WROVER pinout requires trace cut and bodge wires
+
+<a href="https://github.com/FujiNetWIFI/FujiNetWIFI.github.io/blob/master/assets/FujiNet-Prototype-Vertical-XE-and-XL-Style.png" target="_blank"><img src="https://github.com/FujiNetWIFI/FujiNetWIFI.github.io/blob/master/assets/FujiNet-Prototype-Vertical-XE-and-XL-Style.png" width="200px"></a>
+
+Schematic (with fixes):
+
+<a href="https://github.com/FujiNetWIFI/fujinet-hardware/blob/master/Schematics/fujinet-schematic-esp32-wrover_03.3_20200414.jpg" target="_blank"><img src="https://github.com/FujiNetWIFI/fujinet-hardware/blob/master/Schematics/fujinet-schematic-esp32-wrover_03.3_20200414.jpg" width="200px"></a>
+
+----
+
+Rev5 - ESP32-03-20200405 (aka the FrankenFuji)
+====
+* Designed by: @mozzwald
+* First Vertical Design
+* Pinout mistake on SIO connectors, only socket attached
+* Works, but only 1 made due to mistake
+
+<a href="https://github.com/FujiNetWIFI/FujiNetWIFI.github.io/blob/master/wiki/FujiNet_rev5_FrankenFuji_20200405.jpg" target="_blank"><img src="https://github.com/FujiNetWIFI/FujiNetWIFI.github.io/blob/master/wiki/FujiNet_rev5_FrankenFuji_20200405.jpg" width="200px"></a>
+
+----
+
 Rev4 - ESP32-01-20191206 (aka The Ice Cream Sandwich)
 ====
 * Designed by: @mozzwald
@@ -14,6 +40,10 @@ Rev4 - ESP32-01-20191206 (aka The Ice Cream Sandwich)
 <a href="https://github.com/FujiNetWIFI/FujiNetWIFI.github.io/blob/master/wiki/FujiNet_rev4_ESP-01-20191206_3.jpg" target="_blank"><img src="https://github.com/FujiNetWIFI/FujiNetWIFI.github.io/blob/master/wiki/FujiNet_rev4_ESP-01-20191206_3.jpg" width="200px"></a>
 <a href="https://github.com/FujiNetWIFI/FujiNetWIFI.github.io/blob/master/wiki/FujiNet_rev4_ESP-01-20191206_2.jpg" target="_blank"><img src="https://github.com/FujiNetWIFI/FujiNetWIFI.github.io/blob/master/wiki/FujiNet_rev4_ESP-01-20191206_2.jpg" width="200px"></a>
 <a href="https://github.com/FujiNetWIFI/FujiNetWIFI.github.io/blob/master/wiki/FujiNet_rev4_ESP-01-20191206_1.jpg" target="_blank"><img src="https://github.com/FujiNetWIFI/FujiNetWIFI.github.io/blob/master/wiki/FujiNet_rev4_ESP-01-20191206_1.jpg" width="200px"></a>
+
+Schematic:
+
+<a href="https://github.com/FujiNetWIFI/fujinet-hardware/raw/master/Schematics/fujinet-schematic-esp32_01_20191206.jpg" target="_blank"><img src="https://github.com/FujiNetWIFI/fujinet-hardware/raw/master/Schematics/fujinet-schematic-esp32_01_20191206.jpg" width="200px"></a>
 
 ----
 
