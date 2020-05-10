@@ -10,9 +10,9 @@ User Documentation
 ------------------
 [[CONFIG Users Guide]]
 
-Schematics
+Hardware
 ----------
-Schematics for the latest board can be found in the [hardware repo](https://github.com/FujiNetWIFI/fujinet-hardware/)
+Details on each hardware revision available [here](https://github.com/FujiNetWIFI/atariwifi/wiki/Prototype-Board-Revisions) which includes images & some schematics. Detailed hardware information when made available will be in the [hardware repo](https://github.com/FujiNetWIFI/fujinet-hardware/). Do you have a board? Please put in your info into [The Hacker List](Hacker-List)
 
 Programming Info
 ----------------
@@ -27,10 +27,6 @@ Development Info
 
 * [[Active Branches]]
 * [[Printer Emulation]]
-
-Do you have a board?
---------------------
-Please put in your info into [The Hacker List](Hacker-List)
 
 ### Arduino code bring-up
 Also, a quick reference for initial board-bring-up and testing:
