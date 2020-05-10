@@ -3,9 +3,17 @@ Rev6 - ESP32-03.2-20200414
 * Designed by: @mozzwald
 * Vertical Design
 * First to use ESP32-WROVER module with 16MB Flash & 8MB PSRAM
-* Mistake in WROVER pinout requires trace cut and bodge wires
+* Limited run of 10 for developers & testers
+* Added extra button & Bluetooth LED
+* Retains pass through SIO ports (Plug & Receptacle)
+* Optional JTAG port for development
+* [XL](https://www.tinkercad.com/things/jenuZODm3Bo) or [XE](https://www.tinkercad.com/things/fNl6FYn8evo) styled case options
+* Mistake in pcb design requires trace cut and bodge wires
 
 <a href="https://github.com/FujiNetWIFI/FujiNetWIFI.github.io/blob/master/assets/FujiNet-Prototype-Vertical-XE-and-XL-Style.png" target="_blank"><img src="https://github.com/FujiNetWIFI/FujiNetWIFI.github.io/blob/master/assets/FujiNet-Prototype-Vertical-XE-and-XL-Style.png" width="200px"></a>
+<a href="https://github.com/FujiNetWIFI/FujiNetWIFI.github.io/blob/master/wiki/FujiNet-rev6-on-800.jpg" target="_blank"><img src="https://github.com/FujiNetWIFI/FujiNetWIFI.github.io/blob/master/wiki/FujiNet-rev6-on-800.jpg" width="200px"></a>
+<a href="https://github.com/FujiNetWIFI/FujiNetWIFI.github.io/blob/master/wiki/FujiNet-rev6-on-800xl.jpg" target="_blank"><img src="https://github.com/FujiNetWIFI/FujiNetWIFI.github.io/blob/master/wiki/FujiNet-rev6-on-800xl.jpg" width="200px"></a>
+<a href="https://github.com/FujiNetWIFI/FujiNetWIFI.github.io/blob/master/wiki/FujiNet-rev6-pcb-bodge.jpg" target="_blank"><img src="https://github.com/FujiNetWIFI/FujiNetWIFI.github.io/blob/master/wiki/FujiNet-rev6-pcb-bodge.jpg" width="200px"></a>
 
 Schematic (with fixes):
 
