@@ -12,8 +12,7 @@ User Documentation
 
 Schematics
 ----------
-Schematics for the latest board can be found, here: 
-![WROVER-Schematic](https://github.com/FujiNetWIFI/atariwifi/raw/master/schematics/fujinet-esp32-wrover.jpg)
+Schematics for the latest board can be found in the [hardware repo](https://github.com/FujiNetWIFI/fujinet-hardware/)
 
 Programming Info
 ----------------
