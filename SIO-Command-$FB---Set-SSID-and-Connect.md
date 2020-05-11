@@ -14,10 +14,10 @@ Both string values are NUL terminated.
 | DUNIT	| $01  	|
 | DCOMND | $FB |
 | DSTATS | $80 |
-| DBUF | Pointer to a 96 byte buffer containing ssid and password, example struct below |
+| DBUF | Pointer to a 96 byte buffer containing SSID and password, example struct below |
 | DTIMLO | $0F | 
 | DBYT | 96 |
-| DAUX1 | 0 |
+| DAUX1 | 1 = Ask FujiNet to store SSID and password in its configuration immediately  |
 | DAUX2 | 0 |
 
 ## Examples
