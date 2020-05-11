@@ -1,8 +1,8 @@
-# Set SSID and Connect ($FB)
+# Get SSID ($FE)
 
 ## Description
 
-Given a network SSID string (32 characters), and a password (64 characters), connect to the requested network.
+FujiNet will return the SSID (32 characters) and passphrase (64 characters) currently stored in its configuration.
 
 Both string values are NUL terminated.
 
@@ -12,12 +12,12 @@ Both string values are NUL terminated.
 |---	|---	|
 | DDEVIC | $70   	|
 | DUNIT	| $01  	|
-| DCOMND | $FB |
-| DSTATS | $80 |
-| DBUF | Pointer to a 96 byte buffer containing SSID and password, example struct below |
+| DCOMND | $FE |
+| DSTATS | $40 |
+| DBUF | Pointer to a 96 byte buffer to store returned SSID and password, example struct below |
 | DTIMLO | $0F | 
 | DBYT | 96 |
-| DAUX1 | 1 = Ask FujiNet to store SSID and password in its configuration immediately; 0 = Information is used, but not saved until a save operation occurs |
+| DAUX1 | 0 |
 | DAUX2 | 0 |
 
 ## Examples
@@ -38,14 +38,14 @@ Both string values are NUL terminated.
     } netConfig;
     
     /**
-     * Write desired SSID and password to SIO
+     * Read current SSID and password from SIO
      */
     unsigned char config_set_ssid(void)
     {
       OS.dcb.ddevic=0x70;
       OS.dcb.dunit=1;
-      OS.dcb.dcomnd=0xFB; // Set SSID
-      OS.dcb.dstats=0x80; // Computer->Peripheral
+      OS.dcb.dcomnd=0xFE; // Get SSID
+      OS.dcb.dstats=0x40; // Peripheral->Computer
       OS.dcb.dbuf=&netConfig.rawData;
       OS.dcb.dtimlo=0x0f; // 15 second timeout
       OS.dcb.dbyt=sizeof(netConfig.rawData);
@@ -57,5 +57,6 @@ Both string values are NUL terminated.
 
 ## See Also
 
+* Set SSID
 * Scan Networks
 * Scan Result
