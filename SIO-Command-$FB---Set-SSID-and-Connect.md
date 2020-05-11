@@ -17,7 +17,7 @@ Both string values are NUL terminated.
 | DBUF | Pointer to a 96 byte buffer containing SSID and password, example struct below |
 | DTIMLO | $0F | 
 | DBYT | 96 |
-| DAUX1 | 1 = Ask FujiNet to store SSID and password in its configuration immediately  |
+| DAUX1 | 1 = Ask FujiNet to store SSID and password in its configuration immediately; 0 = Information is used, but not saved until a save operation occurs |
 | DAUX2 | 0 |
 
 ## Examples
