@@ -57,5 +57,6 @@ Both string values are NUL terminated.
 
 ## See Also
 
+* Get SSID
 * Scan Networks
 * Scan Result
