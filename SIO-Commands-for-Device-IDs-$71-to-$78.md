@@ -14,4 +14,17 @@ The following table shows the currently proposed SIO commands for Device $71 to 
 
 Any commands not listed here are considered special, and are sent to the underlying protocol to be queried for support (by determining if a valid DSTATS is returned for the given special command), therefore any handler should issue a $FF command before sending a special command. 
 
+## TCP Protocol SIO Commands
+
+| Command | Description |
+|---      |---          |
+| 'A'     | [[N: SIO Command 'A' - Accept]] |
+
+## UDP Protocol SIO Commands
+
+| Command | Description |
+|---      |---          
+| 'D'     | [[N: SIO Command 'D' - Set UDP Destination]]
+ 
+
 This list is very much in progress and is subject to change.
