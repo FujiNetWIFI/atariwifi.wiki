@@ -28,3 +28,5 @@ Any commands not listed here are considered special, and are sent to the underly
  
 
 This list is very much in progress and is subject to change.
+
+Note for Thom, command $FE needs to change to $2C!
