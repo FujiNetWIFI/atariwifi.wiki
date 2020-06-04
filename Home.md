@@ -9,6 +9,7 @@ More stuff to come, but for now:
 User Documentation
 ------------------
 [[CONFIG Users Guide]]
+[[Using the N: Device]]
 
 Hardware
 ----------
