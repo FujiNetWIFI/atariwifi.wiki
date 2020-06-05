@@ -89,14 +89,14 @@ This protocol can be used to open up a connection to a TCP socket specified by h
 
 TCP (Transmission Control Protocol) connections are stream oriented, the TCP/IP network does all of the hard work of ensuring that data sent via this method arrives from one host to another not only reliably, but also in the correct order.
 
-**Note:** Due to a limitation in the ESP32, there can be a maximum of 4 simultaneous TCP connections. If too many TCP connections are attempted to be open, an error will result.
+**Note:** Due to a limitation in the ESP32, there can be a maximum of 4 simultaneous TCP connections. An error will be returned if too many TCP connections are attempted to be open simultaneously.
 
 #### Client 
 
 The format of a TCP devicespec is:
 
 ```
-N[x]:TCP://<HOST>[:PORT]//
+N[x]:TCP://<HOST>[:PORT]/
 ```
 
 Where:
