@@ -190,11 +190,11 @@ N[x]:FTP://[username:password@]<HOSTNAME>[:PORT]/<PATH>
 
 Where:
 
-* x is the unit number, from 1-4
-* [username:password] specifies an optional username and password. Anonymous login is done if one is not specified.
-* &lt;HOSTNAME&gt; is the host name or IPv4 address of the FTP server
-* [:port] is the optional control port number. The default port number of 21 is used if one is not specified.
-* &lt;PATH&gt; is the path name to the file on the FTP server.
+* x &emdash; the unit number, from 1-4
+* [username:password] &emdash; an optional username and password. Anonymous login is done if one is not specified.
+* &lt;HOSTNAME&gt; &emdash; the host name or IPv4 address of the FTP server
+* [:port] &emdash; an optional control port number. The default port number of 21 is used if one is not specified.
+* &lt;PATH&gt; &emdash; the path name to the file on the FTP server.
 
 **Notes:**
 
