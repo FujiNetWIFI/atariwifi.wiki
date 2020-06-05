@@ -190,15 +190,15 @@ N[x]:FTP://[username:password@]<HOSTNAME>[:PORT]/<PATH>
 
 Where:
 
-* x &emdash; the unit number, from 1-4
-* [username:password] &emdash; an optional username and password. Anonymous login is done if one is not specified.
-* &lt;HOSTNAME&gt; &emdash; the host name or IPv4 address of the FTP server
-* [:port] &emdash; an optional control port number. The default port number of 21 is used if one is not specified.
-* &lt;PATH&gt; &emdash; the path name to the file on the FTP server.
+* x &mdash; the unit number, from 1-4
+* [username:password] &mdash; an optional username and password. Anonymous login is done if one is not specified.
+* &lt;HOSTNAME&gt; &mdash; the host name or IPv4 address of the FTP server
+* [:port] &mdash; an optional control port number. The default port number of 21 is used if one is not specified.
+* &lt;PATH&gt; &mdash; the path name to the file on the FTP server.
 
 **Notes:**
 
-* If a username is not specified, Anonymous login with the password of fujinet@fujinet.online is used.
+* If a username is not specified, Anonymous login with the password of `fujinet@fujinet.online` is used.
 * If a port is not used, port 21 is assumed.
 * EPSV commands are used to establish the data port connection to the server.
 * A CWD command is issued to the desired path before any file transfer commands are issued.
