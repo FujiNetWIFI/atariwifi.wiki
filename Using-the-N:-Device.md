@@ -57,20 +57,20 @@ N[x]:<PROTO>://<PATH>[:PORT]/
 
 The parts in <> are required, the parts in [] are optional.
 
-In addition, the N: device has the concept of a "current directory" or "prefix" which can be specified by the user to automatically be pre-pended to the user's input. This can save a significant amount of typing for long protocol addresses.
-For example, The prefix for N: could be set to HTTP://ATARI-APPS.IRATA.ONLINE/, and when the user attempts to retrieve N:BURIEDBU.COM, the #FujiNet will automatically resolve the devicespec to: N:HTTP://ATARI-APPS.IRATA.ONLINE/BURIEDBU.COM. The NCD tool, as documented later, can be used to set this value. 
-
 In detail:
 
 * x = a unit number. There are 4 network devices, N1: to N4: if a number isn't specified, unit 1 is assumed.
-* <PROTO> = a Network protocol, currently, the following protocols are supported:
+* &ltPROTO&gt = a Network protocol, currently, the following protocols are supported:
 ** TCP
 ** UDP
 ** HTTP
 ** FTP
 ** TNFS
-* <PATH>, A unique way to identify a network resource, dependent on the protocol chosen. Please read below to see what values are valid for the desired protocol.
+* &ltPATH&gt, A unique way to identify a network resource, dependent on the protocol chosen. Please read below to see what values are valid for the desired protocol.
 * [port], a number from 1-65535 specifying the desired network port for a protocol. This is used when the default network port for a protocol isn't what's desired.
+
+In addition, the N: device has the concept of a "current directory" or "prefix" which can be specified by the user to automatically be pre-pended to the user's input. This can save a significant amount of typing for long protocol addresses.
+For example, The prefix for N: could be set to HTTP://ATARI-APPS.IRATA.ONLINE/, and when the user attempts to retrieve N:BURIEDBU.COM, the #FujiNet will automatically resolve the devicespec to: N:HTTP://ATARI-APPS.IRATA.ONLINE/BURIEDBU.COM. The NCD tool, as documented later, can be used to set this value. 
 
 ## Protocols
 
