@@ -321,7 +321,7 @@ Should you accidentally specify a directory as a file, you can back out by simpl
 
 ### NPWD
 
-NPWD is the complement to NCD, showing the value of the current working directory. It only has one parameter, the N: device to query. If one isn't specified, N: is assumed.
+NPWD is the complement to NCD, showing the value of the current working directory. It only has one parameter, the specific N: device to query. If one isn't specified, "N1:" is assumed.
 
 ```
 D1:NPWD N:
@@ -342,7 +342,7 @@ NDIR can be used to retrieve a directory from a network file system. It only has
 NDIR <devicespec>
 ```
 
-As with NCD, if N: is not specified, N: is assumed. If a wildcard isn't specified, * is assumed. If parameters aren't specified, interactive mode is assumed, and the path is asked.
+As with NCD, if N: is not specified, "N1:" is assumed. If a filename spec isn't specified, the wildcard "*" is assumed. If parameters aren't specified, interactive mode is assumed, and you are prompted for the path.
 
 ```
 D1:NDIR N:FTP://FTP.PIGWA.NET/
@@ -358,13 +358,13 @@ D1:
 
 ### NCOPY
 
-This utility can be used to copy files to and from network file systems in one of three ways:
+This utility can be used to copy files between network file systems in one of three ways:
 
-* From a CIO device, such as D: to an N: device
+* From a CIO device, such as D:, to an N: device
 * From an N: device to a CIO device, such as D:
-* From one N: device, to another.
+* From one N: device to another
 
-If command line parameters aren't specified, or you are using a menu DOS, the following prompt is displayed:
+If command line parameters aren't specified, or you are using a menu-based DOS, the following prompt is displayed:
 
 ```
 NET COPY--FROM, TO?
@@ -378,7 +378,7 @@ The FROM and TO devicespecs must be separated by a comma. You may optionally pla
 
 Since the NCOPY command talks directly to the #FujiNet over SIO, it attempts to send and receive data with N: file systems in large 16 kilobyte chunks, making file copies marginally faster. As with the other N utilities, NDEV does not need to be present in memory.
 
-#### Copying from a CIO device, such as D: to an N: device
+#### Copying from a CIO device, such as D:, to an N: device
 
 To copy from a CIO device, such as D, to an N: device, use the following parameters:
 
@@ -394,27 +394,27 @@ D1:FROG.EXE,N:TNFS://HOMESERVER/GAMES/FROG.EXE
 
 #### Copying from an N: device, to a CIO device, such as D:
 
-To copy from an N: device, to a CIO device, such as D:, use the following parameters:
+To copy from an N: device to a CIO device, such as D:, use the following parameters:
 
 ```
 N[x]:<FROM_PATH>,D[x]:TO.FIL
 ```
 
-For example: assume that N:'s prefix is set to FTP://FTP.PIGWA.NET/stuff/collections/holmes cd/Holmes 2/Atari Archives/Antic Files/88/:
+For example: assume that N:'s prefix is set to `FTP://FTP.PIGWA.NET/stuff/collections/holmes cd/Holmes 2/Atari Archives/Antic Files/88/`:
 
 ```
 N:FROG.EXE,D1:FROG.EXE
 ```
 
-#### Copying from one N: device, to another.
+#### Copying from one N: device to another
 
-You can copy from one N: device, to another.
+You can copy from one N: device to another:
 
 ```
 N[x]:<FROM_PATH>,N[x]:<TO_PATH>
 ```
 
-For example, with NCD setting the following two devices
+For example, with NCD setting the following two devices:
 
 ```
 NCD N1:FTP://FTP.PIGWA.NET/pub/collections/holmes cd/Holmes 2/Atari Archives/Antic Files/88/
