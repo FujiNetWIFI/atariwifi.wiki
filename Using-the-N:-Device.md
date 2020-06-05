@@ -152,13 +152,13 @@ If a server, or listening connection is desired, use the following devicespec fo
 N:UDP://:<PORT>/
 ``` 
 
-Since UDP doesn't explicitly make a connection between hosts, the source address of the last received packet is persisted and used for any output.
+Since UDP doesn't explicitly establish connections between hosts, the source address of the last received packet is persisted and used for any output.
 
 ### HTTP/HTTPS
 
 With this protocol, #Fujinet can utilize most of the common HTTP operations such as GET, POST, PUT, and DELETE. This means that the Atari can, through the N: device, read or even write files stored on a web server.
 
-If HTTPS is specified, then an encrypted TLS (nee SSL) connection is negotiated. This allows the Atari to communicate with secure web sites and services.
+If HTTPS is specified, then an encrypted TLS (née SSL) connection is negotiated. This allows the Atari to communicate with secure web sites and services.
 
 The form of an HTTP or HTTPS devicespec is:
 
@@ -182,7 +182,7 @@ N:HTTP://ATARI-APPS.IRATA.ONLINE/BURIEDBU.COM
 
 The FTP protocol allows the N: device to read and write to files exposed via the FTP (File Transfer Protocol). 
 
-The form of the FTP devicespec is:
+The form of an FTP devicespec is:
 
 ```
 N[x]:FTP://[username:password@]<HOSTNAME>[:PORT]/<PATH>
@@ -192,22 +192,22 @@ Where:
 
 * x is the unit number, from 1-4
 * [username:password] specifies an optional username and password. Anonymous login is done if one is not specified.
-* <HOSTNAME> is the host name or IPv4 address of the FTP server
+* &lt;HOSTNAME&gt; is the host name or IPv4 address of the FTP server
 * [:port] is the optional control port number. The default port number of 21 is used if one is not specified.
-* <PATH> is the path name to the file on the FTP server.
+* &lt;PATH&gt; is the path name to the file on the FTP server.
 
 **Notes:**
 
 * If a username is not specified, Anonymous login with the password of fujinet@fujinet.online is used.
 * If a port is not used, port 21 is assumed.
 * EPSV commands are used to establish the data port connection to the server.
-* a CWD command is issued to the desired path, before any file transfer commands are issued.
-* an NLST command is issued in response to asking for a directory.
-* Random access (NOTE/POINT) currently not supported.
-* File deletion is supported
-* File renaming is supported
+* A CWD command is issued to the desired path before any file transfer commands are issued.
+* An NLST command is issued in response to asking for a directory.
+* Random access (NOTE/POINT) is currently not supported.
+* File deletion is supported.
+* File renaming is supported.
 * Lock and Unlock are not supported.
-* Connections are not persisted, a full log in/log out cycle is done for each and every file operation, just like a web browser.
+* Connections are not persisted: a full log-in/log-out cycle is done for each and every file operation, just like a web browser.
 
 ### TNFS
 
