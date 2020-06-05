@@ -174,3 +174,249 @@ To retrieve the file BURIEDBU.COM from HTTP host ATARI-APPS.IRATA.ONLINE, use th
 ```
 N:HTTP://ATARI-APPS.IRATA.ONLINE/BURIEDBU.COM
 ```
+
+**Note:** HTTPS connections incur a slight pause on open, as the #FujiNet needs to negotiate encryption with the host.
+
+### FTP
+
+The FTP protocol allows the N: device to read and write to files exposed via the FTP (File Transfer Protocol). 
+
+The form of the FTP devicespec is:
+
+```
+N[x]:FTP://[username:password@]<HOSTNAME>[:PORT]/<PATH>
+```
+
+Where:
+
+* x is the unit number, from 1-4
+* [username:password] specifies an optional username and password. Anonymous login is done if one is not specified.
+* <HOSTNAME> is the host name or IPv4 address of the FTP server
+* [:port] is the optional control port number. The default port number of 21 is used if one is not specified.
+* <PATH> is the path name to the file on the FTP server.
+
+**Notes:**
+
+* If a username is not specified, Anonymous login with the password of fujinet@fujinet.online is used.
+* If a port is not used, port 21 is assumed.
+* EPSV commands are used to establish the data port connection to the server.
+* a CWD command is issued to the desired path, before any file transfer commands are issued.
+* an NLST command is issued in response to asking for a directory.
+* Random access (NOTE/POINT) currently not supported.
+* File deletion is supported
+* File renaming is supported
+* Lock and Unlock are not supported.
+* Connections are not persisted, a full log in/log out cycle is done for each and every file operation, just like a web browser.
+
+### TNFS
+
+The TNFS protocol allows the N: device to access TNFS file servers. It differs from the TNFS support for "D:" devices, in that instead of emulating a disk drive, and doing sector-level operations on a specific disk image, the N: device can operate on individual files stored on a TNFS file server.
+
+The form of the TNFS filespec is:
+
+```
+N[x]:TNFS://<HOSTNAME>[:PORT]/<PATH>
+```
+
+Where:
+
+* x is the unit number, 1 to 4
+* <HOSTNAME> is the host name or IP address of desired TNFS server.
+* [:port] is the optional port number. UDP port 16384 is used, if one is not specified.
+* <PATH> is the full path to the file stored on the TNFS server.
+
+**Notes:**
+
+* The TNFS server is mounted, the file operation is done, and the TNFS server is unmounted.
+* The TNFS server is always mounted from the root directory. (/)
+* Anonymous login always done, username/password currently not supported.
+* Rename is supported.
+* Delete is supported.
+* Lock/Unlock not supported.
+* Note/Point WILL be supported.
+* If the TNFS server is already mounted by a D: device, the mount and unmount will not be performed, allowing both the N: and D: device to use the same server.
+
+## The N: Tools
+
+The N: tools, NCD, NPWD, NCOPY, NDEL, NREN, and NLOAD are all provided as part of the fnc-tools.atr present on fujinet.online. These tools allow you to either change the operation of the N: device, or to access network resources without needing to load the N: device driver. This is possible because these utilities communicate with the N: device entirely over SIO, and thus do not require NDEV to be loaded.
+
+### NCD
+
+Some network resources point to files stored on file-systems, and sometimes it may be desirable to easily map the N: device to a specific folder on such a filesystem to cut down on the amount of user input required to locate a particular file on a network filesystem. NCD can be used to change the directory of an N: device.
+
+The N tools are designed to work under both menu based DOSes such as Atari DOS 2.5/MyDOS, as well as CLI based DOSes like DOS XL/SpartaDOS, and will adapt themselves appropriately, either accepting parameters from the command line, or by asking for thse parameters interactively.
+
+The command format for NCD is as follows:
+
+```
+NCD [N[x]:][PROTO:]//[HOST][:PORT]/[PATH]
+```
+
+Notice that ALL of these parameters are optional. If the specified directory is blank, then the directory prefix is cleared.
+
+* x is the unit number from 1-4, if a unit number, or the N: is not specified, unit 1 is assumed.
+* PROTO is the desired protocol.
+* HOST is the hostname
+* PORT is the port number 1-65535
+* PATH is the desired path to the resource.
+
+#### Relative versus absolute paths
+
+If only the PATH is specified, the path is assumed to be relative to the directory prefix previously entered, and the new user supplied path is suffixed to the end. This allows you to quickly traverse directory trees while looking at disk directories.
+
+```
+NCD N:games/
+```
+
+If the parameter passed to NCD is /, then the entire path is removed, keeping the protocol, host name, and port. This is akin to re-starting at the root directory of a filesystem.
+
+This changes N: to /
+
+```
+NCD /
+```
+
+If the parameter passed to NCD is .., then the last directory element in the directory prefix is removed. This can be used to return to a parent directory.
+
+``` 
+NCD ..
+```
+
+#### Directories versus files
+
+You must end a directory name in / to let FujiNet know that this is a directory, versus a file.
+
+This is a directory:
+
+```
+N:FTP://FTP.PIGWA.NET/stuff/collections/
+```
+
+This is a file:
+
+```
+N:FTP://FTP.PIGWA.NET/welcome.msg
+```
+
+This allows you to map an N: device DIRECTLY to a file, and thus be able to use the N: device in programs that assume that devicespecs other than D: can't specify files. so you could, for example:
+
+```
+NCD N:FTP://FTP.PIGWA.NET/stuff/collections/holmes cd/Holmes 2/Atari Archives/Antic Files/88/FROG.EXE
+```
+
+and N: would directly point to FROG.EXE, and you can now use DOS XL's COPY command to copy the file:
+
+```
+COPY N: D1:FROG.COM
+```
+
+Should you accidentally specify a directory as a file, you can back out by simply specifying .., as shown above.
+
+### NPWD
+
+NPWD is the complement to NCD, showing the value of the current working directory. It only has one parameter, the N: device to query. If one isn't specified, N: is assumed.
+
+```
+D1:NPWD N:
+FTP://FTP.PIGWA.NET/stuff/collections/holmes cd/Holmes 2/Atari Archives/Antic Files/88/
+```
+
+If no directory prefix is set, then the following message is returned:
+
+```
+NO PREFIX SET
+```
+
+### NDIR
+
+NDIR can be used to retrieve a directory from a network file system. It only has one parameter, the desired N: devicespec.
+
+```
+NDIR <devicespec>
+```
+
+As with NCD, if N: is not specified, N: is assumed. If a wildcard isn't specified, * is assumed. If parameters aren't specified, interactive mode is assumed, and the path is asked.
+
+```
+D1:NDIR N:FTP://FTP.PIGWA.NET/
+Changelog.html
+lost+found
+stuff
+upload
+upload2
+welcome.msg
+
+D1:
+```
+
+### NCOPY
+
+This utility can be used to copy files to and from network file systems in one of three ways:
+
+* From a CIO device, such as D: to an N: device
+* From an N: device to a CIO device, such as D:
+* From one N: device, to another.
+
+If command line parameters aren't specified, or you are using a menu DOS, the following prompt is displayed:
+
+```
+NET COPY--FROM, TO?
+```
+
+Allowing you to enter the copy parameters.
+
+The FROM and TO devicespecs must be separated by a comma. You may optionally place a space after the comma.
+
+**Note:** The FROM and TO paths must correspond to valid devicespecs. For N: devicespecs, the directory prefix is utilized.
+
+Since the NCOPY command talks directly to the #FujiNet over SIO, it attempts to send and receive data with N: file systems in large 16 kilobyte chunks, making file copies marginally faster. As with the other N utilities, NDEV does not need to be present in memory.
+
+#### Copying from a CIO device, such as D: to an N: device
+
+To copy from a CIO device, such as D, to an N: device, use the following parameters:
+
+```
+D[x]:FROM.FIL,N[x]:<TO_PATH>
+```
+
+For example:
+
+```
+D1:FROG.EXE,N:TNFS://HOMESERVER/GAMES/FROG.EXE
+```
+
+#### Copying from an N: device, to a CIO device, such as D:
+
+To copy from an N: device, to a CIO device, such as D:, use the following parameters:
+
+```
+N[x]:<FROM_PATH>,D[x]:TO.FIL
+```
+
+For example: assume that N:'s prefix is set to FTP://FTP.PIGWA.NET/stuff/collections/holmes cd/Holmes 2/Atari Archives/Antic Files/88/:
+
+```
+N:FROG.EXE,D1:FROG.EXE
+```
+
+#### Copying from one N: device, to another.
+
+You can copy from one N: device, to another.
+
+```
+N[x]:<FROM_PATH>,N[x]:<TO_PATH>
+```
+
+For example, with NCD setting the following two devices
+
+```
+NCD N1:FTP://FTP.PIGWA.NET/pub/collections/holmes cd/Holmes 2/Atari Archives/Antic Files/88/
+NCD N2:HTTP://MYHOMESERVER/games/
+```
+
+You can copy FROG.EXE from one to the other:
+
+```
+NCOPY N1:FROG.EXE,N2:FROG.EXE
+```
+
