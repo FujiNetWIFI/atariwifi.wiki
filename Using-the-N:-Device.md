@@ -59,15 +59,15 @@ The parts in <> are required, the parts in [] are optional.
 
 In detail:
 
-* x = a unit number. There are 4 network devices, N1: to N4: if a number isn't specified, unit 1 is assumed.
-* `<`PROTO`>` = a Network protocol, currently, the following protocols are supported:
+* x &mdash; a unit number. There are 4 network devices, N1: to N4: if a number isn't specified, unit 1 is assumed.
+* &lt;PROTO&gt; &mdash; a network protocol, currently, the following protocols are supported:
   * TCP
   * UDP
   * HTTP
   * FTP
   * TNFS
-* `<`PATH`>`, A unique way to identify a network resource, dependent on the protocol chosen. Please read below to see what values are valid for the desired protocol.
-* [port], a number from 1-65535 specifying the desired network port for a protocol. This is used when the default network port for a protocol isn't what's desired.
+* &lt;PATH&gt; &mdash; a unique way to identify a network resource, dependent on the protocol chosen. Please read below to see what values are valid for the desired protocol.
+* [port] &mdash; a number from 1-65535 specifying the desired network port for a protocol. This is used when the default network port for a protocol isn't what's desired.
 
 In addition, the N: device has the concept of a "current directory" or "prefix" which can be specified by the user to automatically be pre-pended to the user's input. This can save a significant amount of typing for long protocol addresses.
 
