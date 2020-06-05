@@ -429,15 +429,15 @@ NCOPY N1:FROG.EXE,N2:FROG.EXE
 
 #### A note about wildcards
 
-Currently wildcards are not supported, they will be supported in the future.
+Currently, the NCOPY utility does not support wildcards. They will be supported in the future.
 
 ### NDEL
 
-NDEL can be used to delete files from network resources. Like the other N tools, it can be used without NDEV being present, as it talks directly to the #FujiNet over SIO.
+NDEL can be used to delete files from network resources. Like the other N: tools, it can be used without NDEV being present, as it talks directly to the #FujiNet over SIO.
 
 As with the other N: tools, if a parameter is not specified, one is asked for interactively.
 
-**WARNING:** Unlike DOS, NDEL does not confirm any deletion! USE WITH CARE!
+**WARNING:** Unlike DOS, NDEL does not prompt to confirm any deletion! USE WITH CARE!
 
 NDEL's only parameter is an N: devicespec pointing to the file to be deleted:
 
@@ -451,27 +451,27 @@ For example:
 NDEL N:HTTP://HOMESERVER/BLAH.TXT
 ```
 
-would delete the file BLAH.TXT from the HTTP server HOMESERVER.
+This would delete the file BLAH.TXT from the HTTP server HOMESERVER.
 
-As with all other tools, if N: isn't specified, or a unit number isn't specified, unit 1 is assumed.
+As with all other tools, if N: isn't specified, or a unit number isn't specified, "N1:" is assumed.
 
 ### NREN
 
 NREN is used to rename a file on a network filesystem. The original and new filenames are specified, separated by a comma.
 
-Like all of the other N tools, NDEV is not required to be present.
+Like all of the other N: tools, NDEV is not required to be present.
 
 ```
 NREN [N[x]]:<OLD>,<NEW>
 ```
 
-For example
+For example:
 
 ```
 D1:NREN N1:TNFS://TMA-1/FOO.TXT,BAR.TXT
 ```
 
-would rename FOO.TXT to BAR.TXT on the TNFS server called TMA-1.
+This would rename FOO.TXT to BAR.TXT on the TNFS server called TMA-1.
 
 ### NLOAD
 
@@ -481,7 +481,7 @@ This tool will allow you to load a binary file from an N: device and execute it.
 
 ## Using N: in BASIC
 
-Since N: is a CIO device, it can be used in BASIC, once the NDEV handler is loaded. It can be used not only to load and save BASIC files to network filesystems, but it can also be used to open data files on network filesystems, and even directly open IOCB channels to TCP or UDP network sockets.
+Since N: is a CIO device, it can be used in BASIC, once the NDEV handler is loaded. It can be used not only to load and save BASIC files to network filesystems, but also to open data files on network filesystems, and even directly open IOCB channels to TCP or UDP network sockets.
 
 ### N: devicespecs in BASIC
 
