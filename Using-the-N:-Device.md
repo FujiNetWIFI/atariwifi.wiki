@@ -20,13 +20,13 @@ Once loaded, a banner is shown, and the handler is positioned into memory direct
 
 ## Smoke Testing the N: device
 
-The N: Device operation can quickly be verified by loading a piece of software, from BASIC:
+N: Device operation can quickly be verified by using it to load a piece of software. For example, from BASIC:
 
 ```
 #FUJINET READY 
 
 READY
-RUN"N:HTTP://ATARI-APPS.IRATA.ONLINE/BLACKJACK.BAS"
+RUN "N:HTTP://ATARI-APPS.IRATA.ONLINE/BLACKJACK.BAS"
 ```
 
 If everything is working as it should be, you should see a game of Blackjack running.
