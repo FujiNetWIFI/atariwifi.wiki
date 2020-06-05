@@ -241,13 +241,13 @@ Where:
 
 The N: tools - currently NCD, NPWD, NCOPY, NDEL, NREN, and NLOAD - are all provided as part of the fnc-tools.atr disk image present on fujinet.online. These tools allow you to either change the operation of the N: device or to access network resources without needing to load the N: device driver. This is possible because these utilities communicate with the N: device entirely over SIO, and thus do not require NDEV to be loaded.
 
-All of the N tools, like the rest of fnc-tools, have a corresponding .DOC file, containing documentation on how to use each command, therefore what is here is more of a terse abbreviation of those manual pages.
+All of the N: tools, like the rest of fnc-tools, have a corresponding .DOC file containing documentation on how to use each command. What follows is a terse abbreviation of those manual pages.
 
 ### NCD
 
 Some network resources point to files stored on file-systems, and sometimes it may be desirable to easily map the N: device to a specific folder on such a filesystem to cut down on the amount of user input required to locate a particular file on a network filesystem. NCD can be used to change the directory of an N: device.
 
-The N tools are designed to work under both menu based DOSes such as Atari DOS 2.5/MyDOS, as well as CLI based DOSes like DOS XL/SpartaDOS, and will adapt themselves appropriately, either accepting parameters from the command line, or by asking for thse parameters interactively.
+The N: tools are designed to work under both menu based DOSes such as Atari DOS 2.5/MyDOS, as well as CLI based DOSes like DOS XL/SpartaDOS, and will adapt themselves appropriately - either accepting parameters from the command line or  asking for these parameters interactively.
 
 The command format for NCD is as follows:
 
@@ -255,31 +255,35 @@ The command format for NCD is as follows:
 NCD [N[x]:][PROTO:]//[HOST][:PORT]/[PATH]
 ```
 
-Notice that ALL of these parameters are optional. If the specified directory is blank, then the directory prefix is cleared.
+Notice that ALL of these parameters are optional. If no arguments are specified, then the directory prefix is cleared.
 
-* x is the unit number from 1-4, if a unit number, or the N: is not specified, unit 1 is assumed.
-* PROTO is the desired protocol.
-* HOST is the hostname
-* PORT is the port number 1-65535
-* PATH is the desired path to the resource.
+* x &mdash; the unit number from 1-4. If a unit number, or the N: is not specified, N1: is assumed.
+* [PROTO:] &mdash; the desired protocol
+* [HOST] &mdash the host name
+* [:PORT] &mdash the port number 1-65535
+* [PATH] &mdash the desired path to the resource
 
 #### Relative versus absolute paths
 
-If only the PATH is specified, the path is assumed to be relative to the directory prefix previously entered, and the new user supplied path is suffixed to the end. This allows you to quickly traverse directory trees while looking at disk directories.
+If only the PATH is specified, the path is assumed to be relative to the currently stored directory prefix, and the new user supplied path is added to the end. This allows you to quickly traverse directory trees while looking at disk directories.
+
+Example:
 
 ```
 NCD N:games/
 ```
 
-If the parameter passed to NCD is /, then the entire path is removed, keeping the protocol, host name, and port. This is akin to re-starting at the root directory of a filesystem.
+If the parameter passed to NCD is "/", then the entire path is removed, keeping the protocol, host name, and port. This is akin to re-starting at the root directory of a filesystem.
 
-This changes N: to /
+For example, this changes N: to /
 
 ```
 NCD /
 ```
 
-If the parameter passed to NCD is .., then the last directory element in the directory prefix is removed. This can be used to return to a parent directory.
+If the parameter passed to NCD is "..", then the last directory element in the directory prefix is removed. This can be used to return to a parent directory.
+
+Example:
 
 ``` 
 NCD ..
@@ -287,7 +291,7 @@ NCD ..
 
 #### Directories versus files
 
-You must end a directory name in / to let FujiNet know that this is a directory, versus a file.
+You must end a directory name in / to let FujiNet know that this is a directory and not a file.
 
 This is a directory:
 
@@ -301,7 +305,7 @@ This is a file:
 N:FTP://FTP.PIGWA.NET/welcome.msg
 ```
 
-This allows you to map an N: device DIRECTLY to a file, and thus be able to use the N: device in programs that assume that devicespecs other than D: can't specify files. so you could, for example:
+This allows you to map an N: device DIRECTLY to a file, and thus be able to use the N: device in programs that assume that devicespecs other than D: can't specify files. You could, for example:
 
 ```
 NCD N:FTP://FTP.PIGWA.NET/stuff/collections/holmes cd/Holmes 2/Atari Archives/Antic Files/88/FROG.EXE
