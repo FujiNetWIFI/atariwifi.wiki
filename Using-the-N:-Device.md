@@ -487,24 +487,24 @@ Since N: is a CIO device, it can be used in BASIC, once the NDEV handler is load
 
 BASIC can support devicespecs up to 128 characters in length, and thus it is easy to specify a full N: devicespec without needing to utilize NCD or other tools.
 
-### Loading BASIC programs from the N: device.
+### Loading BASIC programs from the N: device
 
 Loading BASIC programs from the network is simple. If no directory prefix is specified:
 
 ```
-RUN"N:HTTP://ATARI-APPS.IRATA.ONLINE/BLACKJACK.BAS" 
+RUN "N:HTTP://ATARI-APPS.IRATA.ONLINE/BLACKJACK.BAS" 
 ```
 
 would load BLACKJACK.BAS from ATARI-APPS.IRATA.ONLINE over HTTP.
 
-BASIC can also fully utilize the directory prefix, and make it easier to load programs, XIO call 44 is provided for this purpose, matching the same call in MyDOS and SpartaDOS:
+BASIC can also fully utilize the directory prefix, making it easier to load programs. XIO call 44 is provided for this purpose, matching the same call in MyDOS and SpartaDOS:
 
 ```
 READY
 XIO 44,#1,0,0,"N:HTTP://ATARI-APPS.IRATA.ONLINE/"
 
 READY
-RUN"N:BLACKJACK.BAS
+RUN "N:BLACKJACK.BAS"
 ```
 
 This works irrespective of the currently loaded DOS.
@@ -514,19 +514,19 @@ This works irrespective of the currently loaded DOS.
 Saving BASIC programs can be done in precisely the same way as with a disk:
 
 ```
-SAVE"N:TNFS://HOMESERVER/PEWPEW.BAS"
+SAVE "N:TNFS://HOMESERVER/PEWPEW.BAS"
 ```
 
-or, if using a prefix:
+Using a prefix:
 
 ```
 READY
 XIO 44,#1,0,0,"N:TNFS://HOMESERVER/"
 
 READY
-SAVE"N:PEWPEW.BAS
+SAVE "N:PEWPEW.BAS"
 ```
 
 ### Doing I/O in BASIC
 
-Since the N: device exposes a full CIO device, 
+Since the N: device exposes a full CIO device, it is possible to use all the available CIO commands to interact with files, directories, and TCP/IP sockets on the network.
