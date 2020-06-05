@@ -67,7 +67,7 @@ In detail:
   * FTP
   * TNFS
 * &lt;PATH&gt; &mdash; a unique way to identify a network resource, dependent on the protocol chosen. Please read below to see what values are valid for the desired protocol.
-* [port] &mdash; a number from 1-65535 specifying the desired network port for a protocol. This is used when the default network port for a protocol isn't what's desired.
+* [PORT] &mdash; a number from 1-65535 specifying the desired network port for a protocol. This is used when the default network port for a protocol isn't what's desired.
 
 In addition, the N: device has the concept of a "current directory" or "prefix" which can be specified by the user to automatically be pre-pended to the user's input. This can save a significant amount of typing for long protocol addresses.
 
