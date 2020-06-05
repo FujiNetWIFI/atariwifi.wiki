@@ -89,7 +89,7 @@ This protocol can be used to open up a connection to a TCP socket specified by h
 
 TCP (Transmission Control Protocol) connections are stream oriented, the TCP/IP network does all of the hard work of ensuring that data sent via this method arrives from one host to another not only reliably, but also in the correct order.
 
-**Note:** Due to a limitation in the ESP32, there can be a maximum of 4 simultaneous TCP connections. An error will be returned if too many TCP connections are attempted to be open simultaneously.
+**Note:** Due to resource limitations, there is a maximum of 4 simultaneous TCP connections. An error will be returned if more than this many TCP cconnections are attempted simultaneously.
 
 #### Client 
 
@@ -100,12 +100,12 @@ N[x]:TCP://<HOST>[:PORT]/
 ```
 
 Where:
-* <HOST> is a host name or IPv4 address.
-* [:PORT] is the port number to use. 23 is used as the port number (corresponding to TELNET) if not specified.
+* &lt;HOST&gt; is a host name or IPv4 address.
+* [:PORT] is the port number to use. If not specified, 23 is used as the port number (corresponding to TELNET).
 
 Examples:
 
-To connect to address 192.168.1.1 port 1234, use:
+To connect to address 192.168.1.1 on port 1234, use:
 
 ```
 N:TCP://192.168.1.1:1234/
@@ -113,13 +113,13 @@ N:TCP://192.168.1.1:1234/
 
 #### Server
 
-If a server, or listening connection is desired, use the following devicespec form:
+If a server (listening) connection is desired, use the following devicespec form:
 
 ```
 N:TCP://:<PORT>/
 ``` 
 
-This will open a listening socket that will allow incoming connections. To properly utilize, you must issue an ACCEPT command (XIO 41) to indicate that the waiting client should be attached to the N: device. 
+This will open a listening socket that will allow incoming connections. To utilize this, you must issue an ACCEPT command (XIO 41) when a client is waiting to indicate that the client should be attached to the N: device. 
 
 Example:
 
@@ -130,7 +130,7 @@ N:TCP://:6502/
 ```
 ### UDP
 
-UDP protocol connections are datagram, or packet oriented, and have none of the conveniences of TCP built in, but they do have the advantage that they can be sent efficiently to many different destinations, so long as the program using them takes care to understand that the data may not arrive, or may arrive out of order. This makes UDP very advantageous for programs like games, that send small bits of information to many participants.
+UDP protocol connections are datagram, or packet oriented, and have none of the conveniences of TCP built in. They do have the advantage that they can be sent efficiently to many different destinations, so long as the program using them takes care of cases where the data does not arrive, or arrives out of order. This makes UDP very advantageous for programs like games that send small bits of information to many participants.
 
 #### Client 
 
@@ -141,8 +141,8 @@ N[x]:UDP://<HOST>[:PORT]//
 ```
 
 Where:
-* <HOST> is a host name or IPv4 address.
-* [:PORT] is the port number to use. 6502 is used as the port number, if not specified.
+* &lt;HOST&gt; is a host name or IPv4 address.
+* [:PORT] is the port number to use. If not specified, 6502 is used for the port number.
 
 #### Server
 
