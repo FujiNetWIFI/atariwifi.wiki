@@ -75,11 +75,11 @@ For example, The prefix for N: could be set to `HTTP://ATARI-APPS.IRATA.ONLINE/`
 
 ## Protocols
 
-The purpose of the N: device is to make it possible for the Atari computer to talk various protocols, by using the #FujiNet to provide an I/O channel that the Atari can understand. Since there are many different network protocols in use on the Internet, the goal here is to provide as many of these as possible so that the Atari can easily talk to a wide variety of hosts on the network.
+The purpose of the N: device is to make it possible for the Atari computer to talk various protocols by using the #FujiNet to provide an I/O channel that the Atari can understand. Since there are many different network protocols in use on the Internet, the goal here is to provide as many of these as possible so that the Atari can easily talk to a wide variety of hosts on the network.
 
-The most basic of these are the TCP and UDP protocols, which provide the lowest level form of communication possible on TCP/IP, while other protocols try to help take care of mundane details, to either abstract them for filesystem use, or to make them easier for which to target programs.
+The most basic of these are the TCP and UDP protocols, which provide the lowest level of communication possible on TCP/IP.  Other, higher level protocols try to help take care of mundane details involved in working with TCP and UDP to either abstract them for filesystem use, or to make them easier to target program development.
 
-What follows is a short description of each protocol, and the devicespecs used.
+What follows is a short description of each protocol and the devicespecs used for each.
 
 **Note:** The N: devicespecs resemble URI's used in protocols like HTTP, and in fact that is precisely what they are. It was decided that this was the best way to accomodate the parameters of a wide variety of protocols in a very efficient manner.
 
