@@ -259,9 +259,9 @@ Notice that ALL of these parameters are optional. If no arguments are specified,
 
 * x &mdash; the unit number from 1-4. If a unit number, or the N: is not specified, N1: is assumed.
 * [PROTO:] &mdash; the desired protocol
-* [HOST] &mdash the host name
-* [:PORT] &mdash the port number 1-65535
-* [PATH] &mdash the desired path to the resource
+* [HOST] &mdash; the host name
+* [:PORT] &mdash; the port number 1-65535
+* [PATH] &mdash; the desired path to the resource
 
 #### Relative versus absolute paths
 
