@@ -160,7 +160,7 @@ With this protocol, #Fujinet can utilize most of the common HTTP operations such
 
 If HTTPS is specified, then an encrypted TLS (née SSL) connection is negotiated. This allows the Atari to communicate with secure web sites and services.
 
-The form of an HTTP or HTTPS devicespec is:
+The format of an HTTP or HTTPS devicespec is:
 
 ```
 N[x]:<HTTP|HTTPS>://[username:password@]<PATH>[:PORT]/[?queryvar=queryvalue&...]
@@ -182,7 +182,7 @@ N:HTTP://ATARI-APPS.IRATA.ONLINE/BURIEDBU.COM
 
 The FTP protocol allows the N: device to read and write to files exposed via the FTP (File Transfer Protocol). 
 
-The form of an FTP devicespec is:
+The format of an FTP devicespec is:
 
 ```
 N[x]:FTP://[username:password@]<HOSTNAME>[:PORT]/<PATH>
@@ -193,7 +193,7 @@ Where:
 * x &mdash; the unit number, from 1-4
 * [username:password] &mdash; an optional username and password. Anonymous login is done if one is not specified.
 * &lt;HOSTNAME&gt; &mdash; the host name or IPv4 address of the FTP server
-* [:port] &mdash; an optional control port number. The default port number of 21 is used if one is not specified.
+* [:PORT] &mdash; an optional control port number. The default port number of 21 is used if one is not specified.
 * &lt;PATH&gt; &mdash; the path name to the file on the FTP server.
 
 **Notes:**
@@ -211,9 +211,9 @@ Where:
 
 ### TNFS
 
-The TNFS protocol allows the N: device to access TNFS file servers. It differs from the TNFS support for "D:" devices, in that instead of emulating a disk drive, and doing sector-level operations on a specific disk image, the N: device can operate on individual files stored on a TNFS file server.
+The TNFS protocol allows the N: device to access TNFS file servers. It differs from the TNFS support for "D:" devices in that instead of emulating a disk drive, and doing sector-level operations on a specific disk image, the N: device can operate on individual files stored on a TNFS file server.
 
-The form of the TNFS filespec is:
+The format of a TNFS filespec is:
 
 ```
 N[x]:TNFS://<HOSTNAME>[:PORT]/<PATH>
@@ -221,25 +221,25 @@ N[x]:TNFS://<HOSTNAME>[:PORT]/<PATH>
 
 Where:
 
-* x is the unit number, 1 to 4
-* <HOSTNAME> is the host name or IP address of desired TNFS server.
-* [:port] is the optional port number. UDP port 16384 is used, if one is not specified.
-* <PATH> is the full path to the file stored on the TNFS server.
+* x &mdash; the unit number, 1 to 4
+* &lt;HOSTNAME&gt; &mdash; the host name or IP address of desired TNFS server.
+* [:PORT] is the optional port number. If one is not specified, UDP port 16384 is used.
+* &lt;PATH&gt; is the full path to the file stored on the TNFS server.
 
 **Notes:**
 
 * The TNFS server is mounted, the file operation is done, and the TNFS server is unmounted.
 * The TNFS server is always mounted from the root directory. (/)
-* Anonymous login always done, username/password currently not supported.
+* Anonymous login is always used - username and password are currently not supported.
 * Rename is supported.
 * Delete is supported.
-* Lock/Unlock not supported.
-* Note/Point WILL be supported.
-* If the TNFS server is already mounted by a D: device, the mount and unmount will not be performed, allowing both the N: and D: device to use the same server.
+* Lock/Unlock is not supported.
+* NOTE/POINT WILL be supported.
+* If the TNFS server is already mounted by a D: device, the mount and unmount steps will not be performed, allowing both the N: and D: devices to use the same server.
 
 ## The N: Tools
 
-The N: tools, NCD, NPWD, NCOPY, NDEL, NREN, and NLOAD are all provided as part of the fnc-tools.atr present on fujinet.online. These tools allow you to either change the operation of the N: device, or to access network resources without needing to load the N: device driver. This is possible because these utilities communicate with the N: device entirely over SIO, and thus do not require NDEV to be loaded.
+The N: tools - currently NCD, NPWD, NCOPY, NDEL, NREN, and NLOAD - are all provided as part of the fnc-tools.atr disk image present on fujinet.online. These tools allow you to either change the operation of the N: device or to access network resources without needing to load the N: device driver. This is possible because these utilities communicate with the N: device entirely over SIO, and thus do not require NDEV to be loaded.
 
 All of the N tools, like the rest of fnc-tools, have a corresponding .DOC file, containing documentation on how to use each command, therefore what is here is more of a terse abbreviation of those manual pages.
 
