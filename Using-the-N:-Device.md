@@ -152,7 +152,7 @@ If a server, or listening connection is desired, use the following devicespec fo
 N:UDP://:<PORT>/
 ``` 
 
-Since UDP doesn't explicitly make a connection to another host, the destination address of the last received packet is persisted, and is used for any output.
+Since UDP doesn't explicitly make a connection between hosts, the source address of the last received packet is persisted and used for any output.
 
 ### HTTP/HTTPS
 
