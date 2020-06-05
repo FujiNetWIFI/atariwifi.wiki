@@ -240,6 +240,8 @@ Where:
 
 The N: tools, NCD, NPWD, NCOPY, NDEL, NREN, and NLOAD are all provided as part of the fnc-tools.atr present on fujinet.online. These tools allow you to either change the operation of the N: device, or to access network resources without needing to load the N: device driver. This is possible because these utilities communicate with the N: device entirely over SIO, and thus do not require NDEV to be loaded.
 
+All of the N tools, like the rest of fnc-tools, have a corresponding .DOC file, containing documentation on how to use each command, therefore what is here is more of a terse abbreviation of those manual pages.
+
 ### NCD
 
 Some network resources point to files stored on file-systems, and sometimes it may be desirable to easily map the N: device to a specific folder on such a filesystem to cut down on the amount of user input required to locate a particular file on a network filesystem. NCD can be used to change the directory of an N: device.
@@ -420,3 +422,106 @@ You can copy FROG.EXE from one to the other:
 NCOPY N1:FROG.EXE,N2:FROG.EXE
 ```
 
+#### A note about wildcards
+
+Currently wildcards are not supported, they will be supported in the future.
+
+### NDEL
+
+NDEL can be used to delete files from network resources. Like the other N tools, it can be used without NDEV being present, as it talks directly to the #FujiNet over SIO.
+
+As with the other N: tools, if a parameter is not specified, one is asked for interactively.
+
+**WARNING:** Unlike DOS, NDEL does not confirm any deletion! USE WITH CARE!
+
+NDEL's only parameter is an N: devicespec pointing to the file to be deleted:
+
+```
+NDEL <N_DEVICESPEC>
+```
+
+For example:
+
+```
+NDEL N:HTTP://HOMESERVER/BLAH.TXT
+```
+
+would delete the file BLAH.TXT from the HTTP server HOMESERVER.
+
+As with all other tools, if N: isn't specified, or a unit number isn't specified, unit 1 is assumed.
+
+### NREN
+
+NREN is used to rename a file on a network filesystem. The original and new filenames are specified, separated by a comma.
+
+Like all of the other N tools, NDEV is not required to be present.
+
+```
+NREN [N[x]]:<OLD>,<NEW>
+```
+
+For example
+
+```
+D1:NREN N1:TNFS://TMA-1/FOO.TXT,BAR.TXT
+```
+
+would rename FOO.TXT to BAR.TXT on the TNFS server called TMA-1.
+
+### NLOAD
+
+**NOTE:** This tool isn't written yet, but will be soon.
+
+This tool will allow you to load a binary file from an N: device and execute it. Its only parameter is a valid N: devicespec to the desired binary file.
+
+## Using N: in BASIC
+
+Since N: is a CIO device, it can be used in BASIC, once the NDEV handler is loaded. It can be used not only to load and save BASIC files to network filesystems, but it can also be used to open data files on network filesystems, and even directly open IOCB channels to TCP or UDP network sockets.
+
+### N: devicespecs in BASIC
+
+BASIC can support devicespecs up to 128 characters in length, and thus it is easy to specify a full N: devicespec without needing to utilize NCD or other tools.
+
+### Loading BASIC programs from the N: device.
+
+Loading BASIC programs from the network is simple. If no directory prefix is specified:
+
+```
+RUN"N:HTTP://ATARI-APPS.IRATA.ONLINE/BLACKJACK.BAS" 
+```
+
+would load BLACKJACK.BAS from ATARI-APPS.IRATA.ONLINE over HTTP.
+
+BASIC can also fully utilize the directory prefix, and make it easier to load programs, XIO call 44 is provided for this purpose, matching the same call in MyDOS and SpartaDOS:
+
+```
+READY
+XIO 44,#1,0,0,"N:HTTP://ATARI-APPS.IRATA.ONLINE/"
+
+READY
+RUN"N:BLACKJACK.BAS
+```
+
+This works irrespective of the currently loaded DOS.
+
+### Saving BASIC programs to the network
+
+Saving BASIC programs can be done in precisely the same way as with a disk:
+
+```
+SAVE"N:TNFS://HOMESERVER/PEWPEW.BAS"
+```
+
+or, if using a prefix:
+
+```
+READY
+XIO 44,#1,0,0,"N:TNFS://HOMESERVER/"
+
+READY
+SAVE"N:PEWPEW.BAS
+```
+
+### Doing I/O in BASIC
+
+Since the N: device exposes a full CIO device, 
