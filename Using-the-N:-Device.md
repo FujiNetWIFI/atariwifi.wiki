@@ -305,19 +305,19 @@ This is a file:
 N:FTP://FTP.PIGWA.NET/welcome.msg
 ```
 
-This allows you to map an N: device DIRECTLY to a file, and thus be able to use the N: device in programs that assume that devicespecs other than D: can't specify files. You could, for example:
+This allows you to map an N: device DIRECTLY to a file, and thus be able to use the N: device in programs that assume that devicespecs other than D: can't specify files. For example, you could enter the command:
 
 ```
 NCD N:FTP://FTP.PIGWA.NET/stuff/collections/holmes cd/Holmes 2/Atari Archives/Antic Files/88/FROG.EXE
 ```
 
-and N: would directly point to FROG.EXE, and you can now use DOS XL's COPY command to copy the file:
+and N: would directly point to FROG.EXE. You can now use DOS XL's COPY command to copy the file:
 
 ```
 COPY N: D1:FROG.COM
 ```
 
-Should you accidentally specify a directory as a file, you can back out by simply specifying .., as shown above.
+Should you accidentally specify a directory as a file, you can back out by simply specifying ".." as shown above.
 
 ### NPWD
 
