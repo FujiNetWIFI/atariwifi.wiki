@@ -38,6 +38,10 @@ The PLATFORM.IO version of the code is also ready for a wider group of testers, 
 
 [[Board Bring up for PLATFORM.IO code]]
 
+Info For Testers
+----------------
+* [[Testing Plan]]
+
 Setting up a TNFS Server
 ------------------------
 If you want to be able to expose files to #FujiNet users (e.g. for D: device use), you can set up a TNFS server.
