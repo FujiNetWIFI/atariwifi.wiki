@@ -22,7 +22,7 @@ For this test, you will need:
 12. Using the arrow keys, select Jumpman.atr from the list, and press **RETURN** MOUNT TO DRIVE SLOT screen should appear, with D1: highlighted.
 13. Press **RETURN** to pick D1: Message should change to ENTER: R R/O W R/W ESC ABRT.
 14. Press R for R/O.
-15. Verify that The first drive slot reads: 3 1R /games/Jumpman.atr
+15. Verify that The first drive slot reads: 1 1R /games/Jumpman.atr
 16. Hold OPTION to mount and boot. If using an XL or XE series computer, **HOLD OPTION TO DISABLE BASIC.**
 17. Wait for Jumpman to boot.
 ** First the splash screen.
