@@ -1,10 +1,14 @@
 ## For this test, you will need
 
+* Atari Computer
+* FujiNet
+* to have completed the [[Boot the #FujiNet to CONFIG]] procedure.
+
 ## Steps
 
 1. Reset FujiNet
 2. Power on Atari
-3. Wait for CONFIG to appear.
+3. Wait for CONFIG to appear, and connect to network.
 4. Press E to edit the first host slot, which is now selected. A cursor should appear in the selected host slot.
 5. enter "fujinet.online" and press **RETURN**. The cursor should disappear.
 6. Press ENTER to select "fujinet.online" DISK IMAGES screen should appear, with a list of files.
