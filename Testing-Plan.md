@@ -5,7 +5,14 @@ For people testing #FujiNet:
 
 * [[Before Each Test]]
 * [[Boot the #FujiNet to CONFIG]]
+
+## D: Emulation
+
 * [[Boot a Game from Fujinet.Online]]
 * [[Testing local SD card storage]]
 * [[Creating New Disk]]
 * [[Copying disk from Internet]]
+
+## P: Emulation
+
+* [[Printing Text File to Printer]]
