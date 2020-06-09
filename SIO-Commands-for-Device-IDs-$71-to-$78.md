@@ -9,7 +9,12 @@ The following table shows the currently proposed SIO commands for Device $71 to 
 | 'R'       | [[N: SIO Command 'R' - Read]] |
 | 'S'       | [[N: SIO Command 'S' - Status]] |
 | 'W'       | [[N: SIO Command 'W' - Write]] |
-| $FE       | [[N: SIO Command $FE - Set Prefix]] |
+| 'T'       | [[N: SIO Command 'T' - Set Translation]] |
+| $20       | [[N: SIO Command $20 - Rename File]] |
+| $21       | [[N: SIO Command $21 - Delete File]] |
+| $2A       | [[N: SIO Command $2A - Make Directory]] |
+| $2B       | [[N: SIO Command $2B - Remove Directory ]] |
+| $2C       | [[N: SIO Command $2C - Change Directory]] |
 | $FF       | [[N: SIO Command $FF - Query for Special Command DSTATS]] |
 
 Any commands not listed here are considered special, and are sent to the underlying protocol to be queried for support (by determining if a valid DSTATS is returned for the given special command), therefore any handler should issue a $FF command before sending a special command. 
@@ -28,5 +33,3 @@ Any commands not listed here are considered special, and are sent to the underly
  
 
 This list is very much in progress and is subject to change.
-
-Note for Thom, command $FE needs to change to $2C!
