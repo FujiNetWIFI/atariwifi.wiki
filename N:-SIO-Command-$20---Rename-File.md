@@ -2,7 +2,7 @@
 
 ## Description
 
-Rename the file pointed to by a valid [[N: Devicespec]] to a new name. If the desired protocol does not support rename, an ERROR 146 will be returned.
+Rename the file pointed to by a valid [[N: Devicespec]] to a new name. If the desired protocol does not support rename, an ERROR 144 will be returned, with an extended error of 146 returned by the subsequent STATUS call.
 
 The old filename and new filename are to be separated by a comma, for example:
 
