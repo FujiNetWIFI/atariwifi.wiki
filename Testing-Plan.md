@@ -14,7 +14,10 @@ For people testing #FujiNet:
 * [[Copying disk from Internet]]
 
 ## P: Emulation
-
 * [[Printing Text File to Printer]]
 * [[Printing Epson Graphics Output from Print Shop]]
 
+## R: Emulation
+* [[Connecting to a BBS]]
+* [[Baud Rate Test]]
+* [[Translation Test]]
