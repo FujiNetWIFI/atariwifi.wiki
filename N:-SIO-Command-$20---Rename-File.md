@@ -4,6 +4,12 @@
 
 Rename the file pointed to by a valid [[N: Devicespec]] to a new name. If the desired protocol does not support rename, an ERROR 146 will be returned.
 
+The old filename and new filename are to be separated by a comma, for example:
+
+```
+N:TNFS://TMA-1/OLD.TXT,NEW.TXT
+```
+
 ## Parameters
 
 | DCB  	|Value 	|
@@ -23,14 +29,17 @@ Rename the file pointed to by a valid [[N: Devicespec]] to a new name. If the de
 ### CC65
 
 ```
+
+const char filespec="N:TNFS://TMA-1/OLD.TXT,NEW.TXT\x9b"; // \x9b is EOL.
+
 OS.dcb.ddevic=0x71;
 OS.dcb.dunit=1;
-OS.dcb.dcomnd='W';
+OS.dcb.dcomnd=0x20;
 OS.dcb.dstats=0x80;
-OS.dcb.dbuf=&xmit_buffer;
+OS.dcb.dbuf=&filespec;
 OS.dcb.dtimlo=0x0f;
-OS.dcb.dbyt=xmit_buffer_len;
-OS.dcb.daux1=xmit_buffer_len;
+OS.dcb.dbyt=256;
+OS.dcb.daux1=0;
 OS.dcb.daux2=0;
 ```
 
