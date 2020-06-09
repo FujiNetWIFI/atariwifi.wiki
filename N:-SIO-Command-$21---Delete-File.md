@@ -1,4 +1,4 @@
-# N: SIO Command Rename File($21) 
+# N: SIO Command Delete File($21) 
 
 ## Description
 
