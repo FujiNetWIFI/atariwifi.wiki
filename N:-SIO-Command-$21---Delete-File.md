@@ -1,0 +1,42 @@
+# N: SIO Command Rename File($21) 
+
+## Description
+
+Delete the file pointed to by a valid [[N: Devicespec]] to a new name. If the desired protocol does not support rename, an ERROR 146 will be returned.
+
+## Parameters
+
+| DCB  	|Value 	|
+|---	|---	|
+| DDEVIC | $71   	|
+| DUNIT	| $01 - $04  	|
+| DCOMND | $20 |
+| DSTATS | $80 |
+| DBUF | 256 byte long EOL terminated [[N: Devicespec]] |
+| DTIMLO | $0F |
+| DBYT | 256 |
+| DAUX1 | not used |
+| DAUX2 | not used |
+
+## Examples
+
+### CC65
+
+```
+const char filename[256]="N:TNFS://TMA-1/FOO.TXT";
+
+OS.dcb.ddevic=0x71;
+OS.dcb.dunit=1;
+OS.dcb.dcomnd=0x21;
+OS.dcb.dstats=0x80;
+OS.dcb.dbuf=&filename;
+OS.dcb.dtimlo=0x0f;
+OS.dcb.dbyt=256;
+OS.dcb.daux1=0;
+OS.dcb.daux2=0;
+```
+
+## See Also
+
+Put other related command links here.
+
