@@ -27,5 +27,6 @@
 18. Once logged out, #FujiNet should respond with NO CARRIER.
 19. Test done. Power down Atari.
 
-
 ## Expected Result
+
+* WiFi Modem should be able to properly respond and connect/interact to BBS.FOZZTEXX.NET.
