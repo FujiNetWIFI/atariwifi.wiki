@@ -41,6 +41,7 @@ OS.dcb.dtimlo=0x0f;
 OS.dcb.dbyt=256;
 OS.dcb.daux1=0;
 OS.dcb.daux2=0;
+siov();
 ```
 
 ## See Also
