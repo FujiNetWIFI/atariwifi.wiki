@@ -21,3 +21,4 @@ For people testing #FujiNet:
 * [[Connecting to a BBS]]
 * [[Baud Rate Test]]
 * [[Translation Test]]
+* [[Listen Test]]
