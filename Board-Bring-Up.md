@@ -1,3 +1,10 @@
+# This section is no longer relevant!
+Please see [Board Bring-Up for Platform.IO](https://github.com/FujiNetWIFI/atariwifi/wiki/Board-Bring-up-for-PLATFORM.IO-code) instead.
+
+
+
+***
+
 If you have a board, either from us, or you've built one yourself, one way to test it is below:
 
 ### Install and Run Arduino IDE
