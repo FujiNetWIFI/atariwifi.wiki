@@ -16,3 +16,5 @@ For people testing #FujiNet:
 ## P: Emulation
 
 * [[Printing Text File to Printer]]
+* [[Printing Epson Graphics Output from Print Shop]]
+
