@@ -29,10 +29,6 @@ Development Info
 * [[Active Branches]]
 * [[Printer Emulation]]
 
-### Arduino code bring-up
-Also, a quick reference for initial board-bring-up and testing:
-[Board-Bring-up.](Board-Bring-up)
-
 ### PLATFORM.IO code bring-up
 The PLATFORM.IO version of the code is also ready for a wider group of testers, which combines all of the individual Arduino tests into a single firmware, and this will be the production firmware.
 
