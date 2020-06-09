@@ -49,4 +49,27 @@ HTTP and HTTPS connections can be made to specific URLs. e.g.
 ```
 N:HTTP://WWW.GOOGLE.COM/
 N:HTTPS://WWW.TWITTER.COM/
+N:HTTP://35.239.67.240/BURIEDBU.COM
+```
+
+## TNFS
+
+TNFS connections can be made to TNFS servers. If a port is not specified, the default UDP port of 16384 is assumed.
+
+```
+N:TNFS://TMA-1/
+```
+
+## FTP
+
+FTP connections can be made with the following URL format:
+
+```
+N:FTP://[user:password@]hostname/path
+```
+
+Username and password are optional, if not specified, then anonymous and fujinet@fujinet.online are used, respectively, for Anonymous FTP login.
+
+```
+FTP://FTP.PIGWA.NET/pub/collections/holmes cd/Holmes 2/Atari Archives/Antic Files/88/FROG.EXE
 ```
