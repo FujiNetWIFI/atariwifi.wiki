@@ -38,6 +38,6 @@
 27. The HELP screen should appear, much faster now, since it is transmitted at 19200 baud, and since ICE-T has a large enough RX buffer, all characters should appear, without problem.
 28. Test done. Power off Atari.
 
-
-
 ## Expected Result
+
+* FujiNet should immediately respond to baud rate changes without user intervention.
