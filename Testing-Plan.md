@@ -25,3 +25,5 @@ For people testing #FujiNet:
 
 ## Other Tests
 * [[S.A.M. Emulation on P4:]]
+
+I will write the N: tests, tomorrow! -Thom
