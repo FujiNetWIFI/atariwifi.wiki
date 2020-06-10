@@ -22,3 +22,6 @@ For people testing #FujiNet:
 * [[Baud Rate Test]]
 * [[Translation Test]]
 * [[Listen Test]]
+
+## Other Tests
+* [[S.A.M. Emulation on P4:]]
