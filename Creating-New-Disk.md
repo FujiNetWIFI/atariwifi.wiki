@@ -18,9 +18,9 @@
 9. Press D to select device slots.
 10. Use arrow keys to select device slot 2
 11. Press N.
-12. For Host Slot, press 1 (which is currently defined as SD)
-13. For disk type, press 1 for 90K (single density).
-14. For the name, enter **test.atr**
+12. For the name, enter **test.atr**
+13. For Host Slot, press 1 (which is currently defined as SD)
+14. For disk type, press 1 for 90K (single density).
 15. Are you sure? Y
 16. Ensure that test.atr is now visible in device slot 2. It is mounted READ/WRITE.
 17. Press OPTION to boot. If using XL/XE system, keep option held down until DOS appears.
