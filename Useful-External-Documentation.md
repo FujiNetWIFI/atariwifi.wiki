@@ -39,3 +39,7 @@ ESP-IDF currently uses a GCC 8.2-based toolchain to build ESP32 binaries. This v
 
 [GCC 8.2.0 Documentation](https://gcc.gnu.org/onlinedocs/8.2.0/)
 
+### Altirra Hardware Reference Manual
+Avery Lee's ([phaeron on AtariAge](https://atariage.com/forums/profile/16457-phaeron/)) invaluable documentation on practically every aspect of how Atari 8-bit machines work.
+
+[Altirra Hardware Reference Manual](http://www.virtualdub.org/downloads/Altirra%20Hardware%20Reference%20Manual.pdf)
