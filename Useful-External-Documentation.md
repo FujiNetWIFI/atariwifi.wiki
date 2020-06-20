@@ -19,6 +19,9 @@ ESP-IDF currently uses a build (or "port") of the FreeRTOS 8.2.0 multitasking RT
 Here's a PDF of the FreeRTOS 8.2.3 reference manual:
 [FreeRTOS 8.2.3 Reference Manual](http://read.pudn.com/downloads752/ebook/2995918/FreeRTOS%20Reference%20Manual%20v8.2.3.pdf)
 
+Mastering the FreeRTOS Kernel (pre v9.0.0 version):
+[Mastering the FreeRTOS Real Time Kernel](https://web.archive.org/web/20190827062641/http://www.freertos.org:80/Documentation/161204_Mastering_the_FreeRTOS_Real_Time_Kernel-A_Hands-On_Tutorial_Guide.pdf)
+
 The following is a link to FreeRTOS 9.0.0 documentation. The majority of it is applicable to the FreeRTOS 8.2.0 used in ESP-IDF:
 [FreeRTOS 9 Documentation](https://www.freertos.org/FreeRTOS-V9.html)
 
