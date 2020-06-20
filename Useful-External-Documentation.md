@@ -14,7 +14,7 @@ PlatformIO provides specific documentation and notes on each of the platforms it
 [PlatformIO ESP-IDF Framework Notes](https://docs.platformio.org/en/latest/frameworks/espidf.html)
 
 ### FreeRTOS Reference
-ESP-IDF currently uses a build (or "port") of the FreeRTOS 8.2.0 multitasking RTOS for its base operating system. This port includes some additional functionality - partly from backports of FreeRTOS 9.0 features and partly from ESP-specific features. 
+ESP-IDF currently uses a build (or "port") of the FreeRTOS 8.2.0 multitasking RTOS for its kernel. This port includes some additional functionality - partly from backports of FreeRTOS 9.0 features and partly from ESP-specific features. 
 
 Here's a PDF of the FreeRTOS 8.2.3 reference manual:
 [FreeRTOS 8.2.3 Reference Manual](http://read.pudn.com/downloads752/ebook/2995918/FreeRTOS%20Reference%20Manual%20v8.2.3.pdf)
