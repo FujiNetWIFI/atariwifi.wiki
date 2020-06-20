@@ -26,3 +26,9 @@ _"Various features specific to ESP-IDF FreeRTOS have been added. The features ar
 _"The ESP-IDF FreeRTOS is a modified version of vanilla FreeRTOS which supports symmetric multiprocessing (SMP). ESP-IDF FreeRTOS is based on the Xtensa port of FreeRTOS v8.2.0. This guide outlines the major differences between vanilla FreeRTOS and ESP-IDF FreeRTOS."_
 
 [ESP-IDF FreeRTOS SMP Changes](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-guides/freertos-smp.html)
+
+### GNU Compiler Collection 8.2.0
+ESP-IDF currently uses a GCC 8.2-based toolchain to build ESP32 binaries. This version of GCC supports the "C11" version of the C language and "C++14".
+
+[GCC 8.2.0 Documentation](https://gcc.gnu.org/onlinedocs/8.2.0/)
+
