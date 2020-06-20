@@ -1,7 +1,7 @@
-### PlatformIO Documentation
+### PlatformIO General Documentation
 FujiNet uses the PlatformIO cross-platform development environment to ease firmware development. PlatformIO is currently built on libraries, tools, and extensions to Microsoft Visual Studio Code.
 
-[PlatformIO Documentation](https://docs.platformio.org/)
+[PlatformIO General Documentation](https://docs.platformio.org/)
 
 ### ESP-IDF Documentation
 FujiNet is built on Espressif's "IoT Development Framework", or ESP-IDF for brevity. Note that the documentation web site defaults to the latest available version of the framework, and this is sometimes a pre-release version not yet available to PlatformIO users. Make sure you choose the "latest stable" version from the menu hidden at the bottom-left of the page. The "latest prerelease" version is usually chosen by default.
