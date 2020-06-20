@@ -8,6 +8,11 @@ FujiNet is built on Espressif's "IoT Development Framework", or ESP-IDF for brev
 
 [ESP-IDF Documentation](https://docs.espressif.com/projects/esp-idf/)
 
+### PlatformIO ESP-IDF Guidelines
+PlatformIO provides specific documentation and notes on each of the platforms it targets, including ESP-IDF. These notes are useful in understanding the features and tools specific to ESP-IDF development on PlatformIO:
+
+[PlatformIO ESP-IDF Framework Notes](https://docs.platformio.org/en/latest/frameworks/espidf.html)
+
 ### FreeRTOS Reference
 ESP-IDF currently uses a build (or "port") of the FreeRTOS 8.2.0 multitasking RTOS for its base operating system. Here's a link to a PDF of that version's reference documentation:
 
