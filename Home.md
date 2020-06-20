@@ -34,6 +34,11 @@ The PLATFORM.IO version of the code is also ready for a wider group of testers, 
 
 [[Board Bring up for PLATFORM.IO code]]
 
+### Useful External Documentation
+Links to external documents/sites that are related to #FujiNet development.
+
+[[Useful External Documentation]]
+
 Info For Testers
 ----------------
 * [[Testing Plan]]
