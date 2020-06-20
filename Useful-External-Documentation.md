@@ -17,3 +17,12 @@ PlatformIO provides specific documentation and notes on each of the platforms it
 ESP-IDF currently uses a build (or "port") of the FreeRTOS 8.2.0 multitasking RTOS for its base operating system. Here's a link to a PDF of that version's reference documentation:
 
 [FreeRTOS 8.2.0 Reference Manual](https://www.freertos.org/Documentation/FreeRTOS-Reference-Manual-Table-of-Contents.pdf)
+
+### ESP-IDF Changes to FreeRTOS
+_"Various features specific to ESP-IDF FreeRTOS have been added. The features are as follows:"_
+
+[FreeRTOS Additions](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/system/freertos_additions.html)
+
+_"The ESP-IDF FreeRTOS is a modified version of vanilla FreeRTOS which supports symmetric multiprocessing (SMP). ESP-IDF FreeRTOS is based on the Xtensa port of FreeRTOS v8.2.0. This guide outlines the major differences between vanilla FreeRTOS and ESP-IDF FreeRTOS."_
+
+[ESP-IDF FreeRTOS SMP Changes](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-guides/freertos-smp.html)
